@@ -1,0 +1,40 @@
+Building MRAM 64 sets...
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(64, 8);
+  btb_partition[1].init_btb(64, 1);
+
+[1mChampSim build FAILED!
+
+✗ FAILED for 64
+src/main.cc:287:9: error: ‘mram_total_penalty_cycles’ was not declared in this scope
+src/main.cc:288:9: error: ‘mram_total_writes’ was not declared in this scope
+
+Building MRAM 128 sets...
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(128, 8);
+  btb_partition[1].init_btb(64, 1);
+
+[1mChampSim build FAILED!
+
+✗ FAILED for 128
+src/main.cc:287:9: error: ‘mram_total_penalty_cycles’ was not declared in this scope
+src/main.cc:288:9: error: ‘mram_total_writes’ was not declared in this scope
+
+Building MRAM 256 sets...
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(256, 8);
+  btb_partition[1].init_btb(64, 1);
+
+[1mChampSim build FAILED!
+
+✗ FAILED for 256
+src/main.cc:287:9: error: ‘mram_total_penalty_cycles’ was not declared in this scope
+src/main.cc:288:9: error: ‘mram_total_writes’ was not declared in this scope
+
+Done
+-rwxr-xr-x 1 tusha tusha 2137368 Apr  7 10:03 bin/champsim_mram_128sets
+-rwxr-xr-x 1 tusha tusha 2137368 Apr  7 10:04 bin/champsim_mram_256sets
+-rwxr-xr-x 1 tusha tusha 2137368 Apr  7 10:03 bin/champsim_mram_64sets

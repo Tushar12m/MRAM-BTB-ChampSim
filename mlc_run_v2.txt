@@ -1,0 +1,46 @@
+Found 35 traces
+Running MRAM MLC CSM Variable Latency simulations...
+
+=== 512 sets | soft=+3 | hard=+7 | 16 ways ===
+  Completed: 35/35
+  === Verification for sets=512 ===
+  [MLC-VAR] lines in result: 20 (should be 14+)
+  ✓ Soft latency: 3 (expected 3)
+  ✓ Hard latency: 7 (expected 7)
+  Overall verify: CORRECT
+  IPC=0.648918 MPKI=3.50706
+
+=== 1024 sets | soft=+4 | hard=+9 | 16 ways ===
+  Completed: 35/35
+  === Verification for sets=1024 ===
+  [MLC-VAR] lines in result: 20 (should be 14+)
+  ✓ Soft latency: 4 (expected 4)
+  ✓ Hard latency: 9 (expected 9)
+  Overall verify: CORRECT
+  IPC=0.644942 MPKI=3.22436
+
+=== 2048 sets | soft=+5 | hard=+11 | 16 ways ===
+  Completed: 35/35
+  === Verification for sets=2048 ===
+  [MLC-VAR] lines in result: 20 (should be 14+)
+  ✓ Soft latency: 5 (expected 5)
+  ✓ Hard latency: 11 (expected 11)
+  Overall verify: CORRECT
+  IPC=0.711477 MPKI=3.22356
+
+=== 4096 sets | soft=+6 | hard=+13 | 16 ways ===
+  Completed: 35/35
+  === Verification for sets=4096 ===
+  [MLC-VAR] lines in result: 20 (should be 14+)
+  ✓ Soft latency: 6 (expected 6)
+  ✓ Hard latency: 13 (expected 13)
+  Overall verify: CORRECT
+  IPC=0.684632 MPKI=3.22356
+
+=== All MLC simulations complete ===
+
+=== IPC comparison: SRAM > SLC > MLC must hold ===
+  sets=512: SRAM=0.85754  SLC=0.66349  MLC=0.648918
+  sets=1024: SRAM=0.760031  SLC=0.603577  MLC=0.644942
+  sets=2048: SRAM=0.676138  SLC=0.549438  MLC=0.711477
+  sets=4096: SRAM=0.606538  SLC=0.502574  MLC=0.684632

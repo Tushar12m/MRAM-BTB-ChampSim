@@ -1,0 +1,20 @@
+Found 35 server traces
+Running SRAM 8-way simulations...
+
+=== Set size: 64 ===
+  Completed: 35 / 35 traces
+=== Set size: 128 ===
+  Completed: 35 / 35 traces
+=== Set size: 256 ===
+  Completed: 35 / 35 traces
+=== Set size: 512 ===
+  Completed: 35 / 35 traces
+=== Set size: 1024 ===
+  Completed: 35 / 35 traces
+=== Set size: 2048 ===
+  Completed: 35 / 35 traces
+=== Set size: 4096 ===
+  Completed: 35 / 35 traces
+
+=== All SRAM 8-way simulations complete ===
+Results in: /home/tusha/sram8way_results

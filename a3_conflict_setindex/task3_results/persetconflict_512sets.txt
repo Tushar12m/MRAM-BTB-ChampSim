@@ -1,0 +1,728 @@
+Initialize SIGNATURE TABLE
+ST_SET: 1
+ST_WAY: 256
+ST_TAG_BIT: 16
+ST_TAG_MASK: ffff
+
+Initialize PATTERN TABLE
+PT_SET: 512
+PT_WAY: 4
+SIG_DELTA_BIT: 7
+C_SIG_BIT: 4
+C_DELTA_BIT: 4
+
+Initialize PREFETCH FILTER
+FILTER_SET: 1024
+
+*** ChampSim Multicore Out-of-Order Simulator ***
+
+Warmup Instructions: 50000000
+Simulation Instructions: 50000000
+Number of CPUs: 1
+LLC sets: 2048
+LLC ways: 16
+Off-chip DRAM Size: 4096 MB Channels: 1 Width: 64-bit Data Rate: 3200 MT/s
+
+CPU 0 runs /home/tusha/ChampSim-master-BTBX/dpc3_traces/ipc1_public/server_001.champsimtrace.xz
+Basic BTB sets: 4096 ways: 4 indirect buffer size: 4096 RAS size: 64
+CPU 0 L1D next line prefetcher
+Heartbeat CPU 0 instructions: 10000002 cycles: 3155572 heartbeat IPC: 3.169 cumulative IPC: 3.169 (Simulation time: 0 hr 0 min 26 sec) 
+Heartbeat CPU 0 instructions: 20000000 cycles: 6370828 heartbeat IPC: 3.11017 cumulative IPC: 3.13931 (Simulation time: 0 hr 0 min 49 sec) 
+Heartbeat CPU 0 instructions: 30000003 cycles: 9557601 heartbeat IPC: 3.13797 cumulative IPC: 3.13886 (Simulation time: 0 hr 1 min 13 sec) 
+Heartbeat CPU 0 instructions: 40000002 cycles: 12765616 heartbeat IPC: 3.11719 cumulative IPC: 3.13342 (Simulation time: 0 hr 1 min 39 sec) 
+Heartbeat CPU 0 instructions: 50000003 cycles: 15985361 heartbeat IPC: 3.10584 cumulative IPC: 3.12786 (Simulation time: 0 hr 2 min 4 sec) 
+
+Warmup complete CPU 0 instructions: 50000003 cycles: 15985361 (Simulation time: 0 hr 2 min 4 sec) 
+
+Heartbeat CPU 0 instructions: 60000002 cycles: 26349192 heartbeat IPC: 0.964894 cumulative IPC: 0.964894 (Simulation time: 0 hr 2 min 32 sec) 
+Heartbeat CPU 0 instructions: 70000001 cycles: 36018365 heartbeat IPC: 1.03421 cumulative IPC: 0.998352 (Simulation time: 0 hr 2 min 57 sec) 
+Heartbeat CPU 0 instructions: 80000002 cycles: 45932964 heartbeat IPC: 1.00861 cumulative IPC: 1.00175 (Simulation time: 0 hr 3 min 22 sec) 
+Heartbeat CPU 0 instructions: 90000002 cycles: 56188120 heartbeat IPC: 0.975119 cumulative IPC: 0.994957 (Simulation time: 0 hr 3 min 45 sec) 
+Heartbeat CPU 0 instructions: 100000003 cycles: 65939175 heartbeat IPC: 1.02553 cumulative IPC: 1.00092 (Simulation time: 0 hr 4 min 8 sec) 
+Finished CPU 0 instructions: 50000000 cycles: 49953814 cumulative IPC: 1.00092 (Simulation time: 0 hr 4 min 8 sec) 
+[PERSETCONFLICT] BEGIN_REPORT
+[PERSETCONFLICT] partition=0 numSets=512 total=168577
+[PERSETCONFLICT] partition=0 set=0 conflicts=252
+[PERSETCONFLICT] partition=0 set=1 conflicts=369
+[PERSETCONFLICT] partition=0 set=2 conflicts=349
+[PERSETCONFLICT] partition=0 set=3 conflicts=491
+[PERSETCONFLICT] partition=0 set=4 conflicts=123
+[PERSETCONFLICT] partition=0 set=5 conflicts=435
+[PERSETCONFLICT] partition=0 set=6 conflicts=583
+[PERSETCONFLICT] partition=0 set=7 conflicts=160
+[PERSETCONFLICT] partition=0 set=8 conflicts=165
+[PERSETCONFLICT] partition=0 set=9 conflicts=143
+[PERSETCONFLICT] partition=0 set=10 conflicts=171
+[PERSETCONFLICT] partition=0 set=11 conflicts=431
+[PERSETCONFLICT] partition=0 set=12 conflicts=265
+[PERSETCONFLICT] partition=0 set=13 conflicts=328
+[PERSETCONFLICT] partition=0 set=14 conflicts=379
+[PERSETCONFLICT] partition=0 set=15 conflicts=162
+[PERSETCONFLICT] partition=0 set=16 conflicts=326
+[PERSETCONFLICT] partition=0 set=17 conflicts=383
+[PERSETCONFLICT] partition=0 set=18 conflicts=52
+[PERSETCONFLICT] partition=0 set=19 conflicts=433
+[PERSETCONFLICT] partition=0 set=20 conflicts=322
+[PERSETCONFLICT] partition=0 set=21 conflicts=432
+[PERSETCONFLICT] partition=0 set=22 conflicts=274
+[PERSETCONFLICT] partition=0 set=23 conflicts=108
+[PERSETCONFLICT] partition=0 set=24 conflicts=193
+[PERSETCONFLICT] partition=0 set=25 conflicts=23
+[PERSETCONFLICT] partition=0 set=26 conflicts=294
+[PERSETCONFLICT] partition=0 set=27 conflicts=428
+[PERSETCONFLICT] partition=0 set=28 conflicts=354
+[PERSETCONFLICT] partition=0 set=29 conflicts=394
+[PERSETCONFLICT] partition=0 set=30 conflicts=408
+[PERSETCONFLICT] partition=0 set=31 conflicts=277
+[PERSETCONFLICT] partition=0 set=32 conflicts=360
+[PERSETCONFLICT] partition=0 set=33 conflicts=355
+[PERSETCONFLICT] partition=0 set=34 conflicts=401
+[PERSETCONFLICT] partition=0 set=35 conflicts=501
+[PERSETCONFLICT] partition=0 set=36 conflicts=389
+[PERSETCONFLICT] partition=0 set=37 conflicts=107
+[PERSETCONFLICT] partition=0 set=38 conflicts=11
+[PERSETCONFLICT] partition=0 set=39 conflicts=489
+[PERSETCONFLICT] partition=0 set=40 conflicts=114
+[PERSETCONFLICT] partition=0 set=41 conflicts=6
+[PERSETCONFLICT] partition=0 set=42 conflicts=270
+[PERSETCONFLICT] partition=0 set=43 conflicts=155
+[PERSETCONFLICT] partition=0 set=44 conflicts=212
+[PERSETCONFLICT] partition=0 set=45 conflicts=402
+[PERSETCONFLICT] partition=0 set=46 conflicts=109
+[PERSETCONFLICT] partition=0 set=47 conflicts=334
+[PERSETCONFLICT] partition=0 set=48 conflicts=131
+[PERSETCONFLICT] partition=0 set=49 conflicts=329
+[PERSETCONFLICT] partition=0 set=50 conflicts=505
+[PERSETCONFLICT] partition=0 set=51 conflicts=185
+[PERSETCONFLICT] partition=0 set=52 conflicts=505
+[PERSETCONFLICT] partition=0 set=53 conflicts=391
+[PERSETCONFLICT] partition=0 set=54 conflicts=188
+[PERSETCONFLICT] partition=0 set=55 conflicts=130
+[PERSETCONFLICT] partition=0 set=56 conflicts=373
+[PERSETCONFLICT] partition=0 set=57 conflicts=362
+[PERSETCONFLICT] partition=0 set=58 conflicts=101
+[PERSETCONFLICT] partition=0 set=59 conflicts=384
+[PERSETCONFLICT] partition=0 set=60 conflicts=226
+[PERSETCONFLICT] partition=0 set=61 conflicts=540
+[PERSETCONFLICT] partition=0 set=62 conflicts=168
+[PERSETCONFLICT] partition=0 set=63 conflicts=422
+[PERSETCONFLICT] partition=0 set=64 conflicts=381
+[PERSETCONFLICT] partition=0 set=65 conflicts=219
+[PERSETCONFLICT] partition=0 set=66 conflicts=316
+[PERSETCONFLICT] partition=0 set=67 conflicts=232
+[PERSETCONFLICT] partition=0 set=68 conflicts=284
+[PERSETCONFLICT] partition=0 set=69 conflicts=285
+[PERSETCONFLICT] partition=0 set=70 conflicts=350
+[PERSETCONFLICT] partition=0 set=71 conflicts=347
+[PERSETCONFLICT] partition=0 set=72 conflicts=405
+[PERSETCONFLICT] partition=0 set=73 conflicts=460
+[PERSETCONFLICT] partition=0 set=74 conflicts=270
+[PERSETCONFLICT] partition=0 set=75 conflicts=316
+[PERSETCONFLICT] partition=0 set=76 conflicts=132
+[PERSETCONFLICT] partition=0 set=77 conflicts=348
+[PERSETCONFLICT] partition=0 set=78 conflicts=336
+[PERSETCONFLICT] partition=0 set=79 conflicts=237
+[PERSETCONFLICT] partition=0 set=80 conflicts=265
+[PERSETCONFLICT] partition=0 set=81 conflicts=224
+[PERSETCONFLICT] partition=0 set=82 conflicts=358
+[PERSETCONFLICT] partition=0 set=83 conflicts=670
+[PERSETCONFLICT] partition=0 set=84 conflicts=204
+[PERSETCONFLICT] partition=0 set=85 conflicts=326
+[PERSETCONFLICT] partition=0 set=86 conflicts=336
+[PERSETCONFLICT] partition=0 set=87 conflicts=368
+[PERSETCONFLICT] partition=0 set=88 conflicts=395
+[PERSETCONFLICT] partition=0 set=89 conflicts=231
+[PERSETCONFLICT] partition=0 set=90 conflicts=199
+[PERSETCONFLICT] partition=0 set=91 conflicts=292
+[PERSETCONFLICT] partition=0 set=92 conflicts=292
+[PERSETCONFLICT] partition=0 set=93 conflicts=442
+[PERSETCONFLICT] partition=0 set=94 conflicts=622
+[PERSETCONFLICT] partition=0 set=95 conflicts=231
+[PERSETCONFLICT] partition=0 set=96 conflicts=396
+[PERSETCONFLICT] partition=0 set=97 conflicts=567
+[PERSETCONFLICT] partition=0 set=98 conflicts=743
+[PERSETCONFLICT] partition=0 set=99 conflicts=294
+[PERSETCONFLICT] partition=0 set=100 conflicts=172
+[PERSETCONFLICT] partition=0 set=101 conflicts=132
+[PERSETCONFLICT] partition=0 set=102 conflicts=223
+[PERSETCONFLICT] partition=0 set=103 conflicts=346
+[PERSETCONFLICT] partition=0 set=104 conflicts=189
+[PERSETCONFLICT] partition=0 set=105 conflicts=271
+[PERSETCONFLICT] partition=0 set=106 conflicts=430
+[PERSETCONFLICT] partition=0 set=107 conflicts=98
+[PERSETCONFLICT] partition=0 set=108 conflicts=100
+[PERSETCONFLICT] partition=0 set=109 conflicts=117
+[PERSETCONFLICT] partition=0 set=110 conflicts=196
+[PERSETCONFLICT] partition=0 set=111 conflicts=128
+[PERSETCONFLICT] partition=0 set=112 conflicts=341
+[PERSETCONFLICT] partition=0 set=113 conflicts=511
+[PERSETCONFLICT] partition=0 set=114 conflicts=432
+[PERSETCONFLICT] partition=0 set=115 conflicts=288
+[PERSETCONFLICT] partition=0 set=116 conflicts=710
+[PERSETCONFLICT] partition=0 set=117 conflicts=442
+[PERSETCONFLICT] partition=0 set=118 conflicts=484
+[PERSETCONFLICT] partition=0 set=119 conflicts=440
+[PERSETCONFLICT] partition=0 set=120 conflicts=108
+[PERSETCONFLICT] partition=0 set=121 conflicts=322
+[PERSETCONFLICT] partition=0 set=122 conflicts=672
+[PERSETCONFLICT] partition=0 set=123 conflicts=719
+[PERSETCONFLICT] partition=0 set=124 conflicts=259
+[PERSETCONFLICT] partition=0 set=125 conflicts=266
+[PERSETCONFLICT] partition=0 set=126 conflicts=401
+[PERSETCONFLICT] partition=0 set=127 conflicts=406
+[PERSETCONFLICT] partition=0 set=128 conflicts=431
+[PERSETCONFLICT] partition=0 set=129 conflicts=600
+[PERSETCONFLICT] partition=0 set=130 conflicts=304
+[PERSETCONFLICT] partition=0 set=131 conflicts=324
+[PERSETCONFLICT] partition=0 set=132 conflicts=406
+[PERSETCONFLICT] partition=0 set=133 conflicts=492
+[PERSETCONFLICT] partition=0 set=134 conflicts=140
+[PERSETCONFLICT] partition=0 set=135 conflicts=527
+[PERSETCONFLICT] partition=0 set=136 conflicts=440
+[PERSETCONFLICT] partition=0 set=137 conflicts=147
+[PERSETCONFLICT] partition=0 set=138 conflicts=305
+[PERSETCONFLICT] partition=0 set=139 conflicts=401
+[PERSETCONFLICT] partition=0 set=140 conflicts=214
+[PERSETCONFLICT] partition=0 set=141 conflicts=304
+[PERSETCONFLICT] partition=0 set=142 conflicts=189
+[PERSETCONFLICT] partition=0 set=143 conflicts=293
+[PERSETCONFLICT] partition=0 set=144 conflicts=485
+[PERSETCONFLICT] partition=0 set=145 conflicts=417
+[PERSETCONFLICT] partition=0 set=146 conflicts=512
+[PERSETCONFLICT] partition=0 set=147 conflicts=510
+[PERSETCONFLICT] partition=0 set=148 conflicts=438
+[PERSETCONFLICT] partition=0 set=149 conflicts=295
+[PERSETCONFLICT] partition=0 set=150 conflicts=8
+[PERSETCONFLICT] partition=0 set=151 conflicts=222
+[PERSETCONFLICT] partition=0 set=152 conflicts=198
+[PERSETCONFLICT] partition=0 set=153 conflicts=532
+[PERSETCONFLICT] partition=0 set=154 conflicts=381
+[PERSETCONFLICT] partition=0 set=155 conflicts=504
+[PERSETCONFLICT] partition=0 set=156 conflicts=434
+[PERSETCONFLICT] partition=0 set=157 conflicts=171
+[PERSETCONFLICT] partition=0 set=158 conflicts=344
+[PERSETCONFLICT] partition=0 set=159 conflicts=366
+[PERSETCONFLICT] partition=0 set=160 conflicts=358
+[PERSETCONFLICT] partition=0 set=161 conflicts=356
+[PERSETCONFLICT] partition=0 set=162 conflicts=448
+[PERSETCONFLICT] partition=0 set=163 conflicts=321
+[PERSETCONFLICT] partition=0 set=164 conflicts=580
+[PERSETCONFLICT] partition=0 set=165 conflicts=41
+[PERSETCONFLICT] partition=0 set=166 conflicts=135
+[PERSETCONFLICT] partition=0 set=167 conflicts=374
+[PERSETCONFLICT] partition=0 set=168 conflicts=345
+[PERSETCONFLICT] partition=0 set=169 conflicts=248
+[PERSETCONFLICT] partition=0 set=170 conflicts=84
+[PERSETCONFLICT] partition=0 set=171 conflicts=594
+[PERSETCONFLICT] partition=0 set=172 conflicts=243
+[PERSETCONFLICT] partition=0 set=173 conflicts=161
+[PERSETCONFLICT] partition=0 set=174 conflicts=185
+[PERSETCONFLICT] partition=0 set=175 conflicts=321
+[PERSETCONFLICT] partition=0 set=176 conflicts=422
+[PERSETCONFLICT] partition=0 set=177 conflicts=593
+[PERSETCONFLICT] partition=0 set=178 conflicts=50
+[PERSETCONFLICT] partition=0 set=179 conflicts=412
+[PERSETCONFLICT] partition=0 set=180 conflicts=453
+[PERSETCONFLICT] partition=0 set=181 conflicts=307
+[PERSETCONFLICT] partition=0 set=182 conflicts=203
+[PERSETCONFLICT] partition=0 set=183 conflicts=327
+[PERSETCONFLICT] partition=0 set=184 conflicts=350
+[PERSETCONFLICT] partition=0 set=185 conflicts=373
+[PERSETCONFLICT] partition=0 set=186 conflicts=445
+[PERSETCONFLICT] partition=0 set=187 conflicts=334
+[PERSETCONFLICT] partition=0 set=188 conflicts=625
+[PERSETCONFLICT] partition=0 set=189 conflicts=332
+[PERSETCONFLICT] partition=0 set=190 conflicts=243
+[PERSETCONFLICT] partition=0 set=191 conflicts=219
+[PERSETCONFLICT] partition=0 set=192 conflicts=376
+[PERSETCONFLICT] partition=0 set=193 conflicts=742
+[PERSETCONFLICT] partition=0 set=194 conflicts=140
+[PERSETCONFLICT] partition=0 set=195 conflicts=376
+[PERSETCONFLICT] partition=0 set=196 conflicts=219
+[PERSETCONFLICT] partition=0 set=197 conflicts=401
+[PERSETCONFLICT] partition=0 set=198 conflicts=317
+[PERSETCONFLICT] partition=0 set=199 conflicts=227
+[PERSETCONFLICT] partition=0 set=200 conflicts=235
+[PERSETCONFLICT] partition=0 set=201 conflicts=368
+[PERSETCONFLICT] partition=0 set=202 conflicts=499
+[PERSETCONFLICT] partition=0 set=203 conflicts=291
+[PERSETCONFLICT] partition=0 set=204 conflicts=68
+[PERSETCONFLICT] partition=0 set=205 conflicts=89
+[PERSETCONFLICT] partition=0 set=206 conflicts=35
+[PERSETCONFLICT] partition=0 set=207 conflicts=416
+[PERSETCONFLICT] partition=0 set=208 conflicts=936
+[PERSETCONFLICT] partition=0 set=209 conflicts=321
+[PERSETCONFLICT] partition=0 set=210 conflicts=359
+[PERSETCONFLICT] partition=0 set=211 conflicts=294
+[PERSETCONFLICT] partition=0 set=212 conflicts=177
+[PERSETCONFLICT] partition=0 set=213 conflicts=436
+[PERSETCONFLICT] partition=0 set=214 conflicts=276
+[PERSETCONFLICT] partition=0 set=215 conflicts=273
+[PERSETCONFLICT] partition=0 set=216 conflicts=324
+[PERSETCONFLICT] partition=0 set=217 conflicts=648
+[PERSETCONFLICT] partition=0 set=218 conflicts=453
+[PERSETCONFLICT] partition=0 set=219 conflicts=504
+[PERSETCONFLICT] partition=0 set=220 conflicts=180
+[PERSETCONFLICT] partition=0 set=221 conflicts=569
+[PERSETCONFLICT] partition=0 set=222 conflicts=420
+[PERSETCONFLICT] partition=0 set=223 conflicts=324
+[PERSETCONFLICT] partition=0 set=224 conflicts=567
+[PERSETCONFLICT] partition=0 set=225 conflicts=273
+[PERSETCONFLICT] partition=0 set=226 conflicts=263
+[PERSETCONFLICT] partition=0 set=227 conflicts=602
+[PERSETCONFLICT] partition=0 set=228 conflicts=606
+[PERSETCONFLICT] partition=0 set=229 conflicts=549
+[PERSETCONFLICT] partition=0 set=230 conflicts=357
+[PERSETCONFLICT] partition=0 set=231 conflicts=330
+[PERSETCONFLICT] partition=0 set=232 conflicts=262
+[PERSETCONFLICT] partition=0 set=233 conflicts=227
+[PERSETCONFLICT] partition=0 set=234 conflicts=276
+[PERSETCONFLICT] partition=0 set=235 conflicts=737
+[PERSETCONFLICT] partition=0 set=236 conflicts=444
+[PERSETCONFLICT] partition=0 set=237 conflicts=866
+[PERSETCONFLICT] partition=0 set=238 conflicts=304
+[PERSETCONFLICT] partition=0 set=239 conflicts=245
+[PERSETCONFLICT] partition=0 set=240 conflicts=236
+[PERSETCONFLICT] partition=0 set=241 conflicts=676
+[PERSETCONFLICT] partition=0 set=242 conflicts=372
+[PERSETCONFLICT] partition=0 set=243 conflicts=536
+[PERSETCONFLICT] partition=0 set=244 conflicts=413
+[PERSETCONFLICT] partition=0 set=245 conflicts=279
+[PERSETCONFLICT] partition=0 set=246 conflicts=341
+[PERSETCONFLICT] partition=0 set=247 conflicts=408
+[PERSETCONFLICT] partition=0 set=248 conflicts=233
+[PERSETCONFLICT] partition=0 set=249 conflicts=609
+[PERSETCONFLICT] partition=0 set=250 conflicts=175
+[PERSETCONFLICT] partition=0 set=251 conflicts=468
+[PERSETCONFLICT] partition=0 set=252 conflicts=375
+[PERSETCONFLICT] partition=0 set=253 conflicts=32
+[PERSETCONFLICT] partition=0 set=254 conflicts=280
+[PERSETCONFLICT] partition=0 set=255 conflicts=633
+[PERSETCONFLICT] partition=0 set=256 conflicts=160
+[PERSETCONFLICT] partition=0 set=257 conflicts=301
+[PERSETCONFLICT] partition=0 set=258 conflicts=410
+[PERSETCONFLICT] partition=0 set=259 conflicts=171
+[PERSETCONFLICT] partition=0 set=260 conflicts=222
+[PERSETCONFLICT] partition=0 set=261 conflicts=196
+[PERSETCONFLICT] partition=0 set=262 conflicts=330
+[PERSETCONFLICT] partition=0 set=263 conflicts=346
+[PERSETCONFLICT] partition=0 set=264 conflicts=388
+[PERSETCONFLICT] partition=0 set=265 conflicts=164
+[PERSETCONFLICT] partition=0 set=266 conflicts=370
+[PERSETCONFLICT] partition=0 set=267 conflicts=171
+[PERSETCONFLICT] partition=0 set=268 conflicts=263
+[PERSETCONFLICT] partition=0 set=269 conflicts=206
+[PERSETCONFLICT] partition=0 set=270 conflicts=381
+[PERSETCONFLICT] partition=0 set=271 conflicts=253
+[PERSETCONFLICT] partition=0 set=272 conflicts=387
+[PERSETCONFLICT] partition=0 set=273 conflicts=605
+[PERSETCONFLICT] partition=0 set=274 conflicts=173
+[PERSETCONFLICT] partition=0 set=275 conflicts=525
+[PERSETCONFLICT] partition=0 set=276 conflicts=361
+[PERSETCONFLICT] partition=0 set=277 conflicts=284
+[PERSETCONFLICT] partition=0 set=278 conflicts=288
+[PERSETCONFLICT] partition=0 set=279 conflicts=286
+[PERSETCONFLICT] partition=0 set=280 conflicts=191
+[PERSETCONFLICT] partition=0 set=281 conflicts=404
+[PERSETCONFLICT] partition=0 set=282 conflicts=153
+[PERSETCONFLICT] partition=0 set=283 conflicts=376
+[PERSETCONFLICT] partition=0 set=284 conflicts=342
+[PERSETCONFLICT] partition=0 set=285 conflicts=104
+[PERSETCONFLICT] partition=0 set=286 conflicts=78
+[PERSETCONFLICT] partition=0 set=287 conflicts=332
+[PERSETCONFLICT] partition=0 set=288 conflicts=340
+[PERSETCONFLICT] partition=0 set=289 conflicts=366
+[PERSETCONFLICT] partition=0 set=290 conflicts=407
+[PERSETCONFLICT] partition=0 set=291 conflicts=333
+[PERSETCONFLICT] partition=0 set=292 conflicts=77
+[PERSETCONFLICT] partition=0 set=293 conflicts=324
+[PERSETCONFLICT] partition=0 set=294 conflicts=167
+[PERSETCONFLICT] partition=0 set=295 conflicts=381
+[PERSETCONFLICT] partition=0 set=296 conflicts=661
+[PERSETCONFLICT] partition=0 set=297 conflicts=365
+[PERSETCONFLICT] partition=0 set=298 conflicts=382
+[PERSETCONFLICT] partition=0 set=299 conflicts=639
+[PERSETCONFLICT] partition=0 set=300 conflicts=441
+[PERSETCONFLICT] partition=0 set=301 conflicts=299
+[PERSETCONFLICT] partition=0 set=302 conflicts=343
+[PERSETCONFLICT] partition=0 set=303 conflicts=326
+[PERSETCONFLICT] partition=0 set=304 conflicts=442
+[PERSETCONFLICT] partition=0 set=305 conflicts=207
+[PERSETCONFLICT] partition=0 set=306 conflicts=433
+[PERSETCONFLICT] partition=0 set=307 conflicts=487
+[PERSETCONFLICT] partition=0 set=308 conflicts=669
+[PERSETCONFLICT] partition=0 set=309 conflicts=428
+[PERSETCONFLICT] partition=0 set=310 conflicts=351
+[PERSETCONFLICT] partition=0 set=311 conflicts=181
+[PERSETCONFLICT] partition=0 set=312 conflicts=148
+[PERSETCONFLICT] partition=0 set=313 conflicts=152
+[PERSETCONFLICT] partition=0 set=314 conflicts=290
+[PERSETCONFLICT] partition=0 set=315 conflicts=536
+[PERSETCONFLICT] partition=0 set=316 conflicts=492
+[PERSETCONFLICT] partition=0 set=317 conflicts=448
+[PERSETCONFLICT] partition=0 set=318 conflicts=389
+[PERSETCONFLICT] partition=0 set=319 conflicts=341
+[PERSETCONFLICT] partition=0 set=320 conflicts=352
+[PERSETCONFLICT] partition=0 set=321 conflicts=49
+[PERSETCONFLICT] partition=0 set=322 conflicts=396
+[PERSETCONFLICT] partition=0 set=323 conflicts=445
+[PERSETCONFLICT] partition=0 set=324 conflicts=315
+[PERSETCONFLICT] partition=0 set=325 conflicts=255
+[PERSETCONFLICT] partition=0 set=326 conflicts=369
+[PERSETCONFLICT] partition=0 set=327 conflicts=445
+[PERSETCONFLICT] partition=0 set=328 conflicts=390
+[PERSETCONFLICT] partition=0 set=329 conflicts=195
+[PERSETCONFLICT] partition=0 set=330 conflicts=283
+[PERSETCONFLICT] partition=0 set=331 conflicts=499
+[PERSETCONFLICT] partition=0 set=332 conflicts=323
+[PERSETCONFLICT] partition=0 set=333 conflicts=269
+[PERSETCONFLICT] partition=0 set=334 conflicts=388
+[PERSETCONFLICT] partition=0 set=335 conflicts=317
+[PERSETCONFLICT] partition=0 set=336 conflicts=148
+[PERSETCONFLICT] partition=0 set=337 conflicts=68
+[PERSETCONFLICT] partition=0 set=338 conflicts=404
+[PERSETCONFLICT] partition=0 set=339 conflicts=502
+[PERSETCONFLICT] partition=0 set=340 conflicts=164
+[PERSETCONFLICT] partition=0 set=341 conflicts=346
+[PERSETCONFLICT] partition=0 set=342 conflicts=276
+[PERSETCONFLICT] partition=0 set=343 conflicts=203
+[PERSETCONFLICT] partition=0 set=344 conflicts=355
+[PERSETCONFLICT] partition=0 set=345 conflicts=411
+[PERSETCONFLICT] partition=0 set=346 conflicts=298
+[PERSETCONFLICT] partition=0 set=347 conflicts=304
+[PERSETCONFLICT] partition=0 set=348 conflicts=284
+[PERSETCONFLICT] partition=0 set=349 conflicts=323
+[PERSETCONFLICT] partition=0 set=350 conflicts=660
+[PERSETCONFLICT] partition=0 set=351 conflicts=287
+[PERSETCONFLICT] partition=0 set=352 conflicts=299
+[PERSETCONFLICT] partition=0 set=353 conflicts=679
+[PERSETCONFLICT] partition=0 set=354 conflicts=245
+[PERSETCONFLICT] partition=0 set=355 conflicts=336
+[PERSETCONFLICT] partition=0 set=356 conflicts=216
+[PERSETCONFLICT] partition=0 set=357 conflicts=87
+[PERSETCONFLICT] partition=0 set=358 conflicts=335
+[PERSETCONFLICT] partition=0 set=359 conflicts=511
+[PERSETCONFLICT] partition=0 set=360 conflicts=280
+[PERSETCONFLICT] partition=0 set=361 conflicts=46
+[PERSETCONFLICT] partition=0 set=362 conflicts=300
+[PERSETCONFLICT] partition=0 set=363 conflicts=194
+[PERSETCONFLICT] partition=0 set=364 conflicts=262
+[PERSETCONFLICT] partition=0 set=365 conflicts=298
+[PERSETCONFLICT] partition=0 set=366 conflicts=339
+[PERSETCONFLICT] partition=0 set=367 conflicts=377
+[PERSETCONFLICT] partition=0 set=368 conflicts=310
+[PERSETCONFLICT] partition=0 set=369 conflicts=202
+[PERSETCONFLICT] partition=0 set=370 conflicts=120
+[PERSETCONFLICT] partition=0 set=371 conflicts=507
+[PERSETCONFLICT] partition=0 set=372 conflicts=30
+[PERSETCONFLICT] partition=0 set=373 conflicts=369
+[PERSETCONFLICT] partition=0 set=374 conflicts=224
+[PERSETCONFLICT] partition=0 set=375 conflicts=378
+[PERSETCONFLICT] partition=0 set=376 conflicts=30
+[PERSETCONFLICT] partition=0 set=377 conflicts=309
+[PERSETCONFLICT] partition=0 set=378 conflicts=420
+[PERSETCONFLICT] partition=0 set=379 conflicts=415
+[PERSETCONFLICT] partition=0 set=380 conflicts=228
+[PERSETCONFLICT] partition=0 set=381 conflicts=251
+[PERSETCONFLICT] partition=0 set=382 conflicts=35
+[PERSETCONFLICT] partition=0 set=383 conflicts=188
+[PERSETCONFLICT] partition=0 set=384 conflicts=181
+[PERSETCONFLICT] partition=0 set=385 conflicts=343
+[PERSETCONFLICT] partition=0 set=386 conflicts=275
+[PERSETCONFLICT] partition=0 set=387 conflicts=465
+[PERSETCONFLICT] partition=0 set=388 conflicts=284
+[PERSETCONFLICT] partition=0 set=389 conflicts=4
+[PERSETCONFLICT] partition=0 set=390 conflicts=343
+[PERSETCONFLICT] partition=0 set=391 conflicts=274
+[PERSETCONFLICT] partition=0 set=392 conflicts=255
+[PERSETCONFLICT] partition=0 set=393 conflicts=364
+[PERSETCONFLICT] partition=0 set=394 conflicts=265
+[PERSETCONFLICT] partition=0 set=395 conflicts=242
+[PERSETCONFLICT] partition=0 set=396 conflicts=399
+[PERSETCONFLICT] partition=0 set=397 conflicts=477
+[PERSETCONFLICT] partition=0 set=398 conflicts=95
+[PERSETCONFLICT] partition=0 set=399 conflicts=134
+[PERSETCONFLICT] partition=0 set=400 conflicts=581
+[PERSETCONFLICT] partition=0 set=401 conflicts=363
+[PERSETCONFLICT] partition=0 set=402 conflicts=289
+[PERSETCONFLICT] partition=0 set=403 conflicts=328
+[PERSETCONFLICT] partition=0 set=404 conflicts=150
+[PERSETCONFLICT] partition=0 set=405 conflicts=0
+[PERSETCONFLICT] partition=0 set=406 conflicts=277
+[PERSETCONFLICT] partition=0 set=407 conflicts=339
+[PERSETCONFLICT] partition=0 set=408 conflicts=471
+[PERSETCONFLICT] partition=0 set=409 conflicts=444
+[PERSETCONFLICT] partition=0 set=410 conflicts=519
+[PERSETCONFLICT] partition=0 set=411 conflicts=74
+[PERSETCONFLICT] partition=0 set=412 conflicts=207
+[PERSETCONFLICT] partition=0 set=413 conflicts=245
+[PERSETCONFLICT] partition=0 set=414 conflicts=474
+[PERSETCONFLICT] partition=0 set=415 conflicts=343
+[PERSETCONFLICT] partition=0 set=416 conflicts=165
+[PERSETCONFLICT] partition=0 set=417 conflicts=378
+[PERSETCONFLICT] partition=0 set=418 conflicts=446
+[PERSETCONFLICT] partition=0 set=419 conflicts=648
+[PERSETCONFLICT] partition=0 set=420 conflicts=232
+[PERSETCONFLICT] partition=0 set=421 conflicts=363
+[PERSETCONFLICT] partition=0 set=422 conflicts=370
+[PERSETCONFLICT] partition=0 set=423 conflicts=521
+[PERSETCONFLICT] partition=0 set=424 conflicts=406
+[PERSETCONFLICT] partition=0 set=425 conflicts=371
+[PERSETCONFLICT] partition=0 set=426 conflicts=269
+[PERSETCONFLICT] partition=0 set=427 conflicts=646
+[PERSETCONFLICT] partition=0 set=428 conflicts=288
+[PERSETCONFLICT] partition=0 set=429 conflicts=457
+[PERSETCONFLICT] partition=0 set=430 conflicts=336
+[PERSETCONFLICT] partition=0 set=431 conflicts=223
+[PERSETCONFLICT] partition=0 set=432 conflicts=297
+[PERSETCONFLICT] partition=0 set=433 conflicts=537
+[PERSETCONFLICT] partition=0 set=434 conflicts=291
+[PERSETCONFLICT] partition=0 set=435 conflicts=619
+[PERSETCONFLICT] partition=0 set=436 conflicts=200
+[PERSETCONFLICT] partition=0 set=437 conflicts=476
+[PERSETCONFLICT] partition=0 set=438 conflicts=369
+[PERSETCONFLICT] partition=0 set=439 conflicts=509
+[PERSETCONFLICT] partition=0 set=440 conflicts=360
+[PERSETCONFLICT] partition=0 set=441 conflicts=428
+[PERSETCONFLICT] partition=0 set=442 conflicts=294
+[PERSETCONFLICT] partition=0 set=443 conflicts=148
+[PERSETCONFLICT] partition=0 set=444 conflicts=225
+[PERSETCONFLICT] partition=0 set=445 conflicts=193
+[PERSETCONFLICT] partition=0 set=446 conflicts=535
+[PERSETCONFLICT] partition=0 set=447 conflicts=245
+[PERSETCONFLICT] partition=0 set=448 conflicts=477
+[PERSETCONFLICT] partition=0 set=449 conflicts=237
+[PERSETCONFLICT] partition=0 set=450 conflicts=293
+[PERSETCONFLICT] partition=0 set=451 conflicts=611
+[PERSETCONFLICT] partition=0 set=452 conflicts=36
+[PERSETCONFLICT] partition=0 set=453 conflicts=584
+[PERSETCONFLICT] partition=0 set=454 conflicts=249
+[PERSETCONFLICT] partition=0 set=455 conflicts=249
+[PERSETCONFLICT] partition=0 set=456 conflicts=348
+[PERSETCONFLICT] partition=0 set=457 conflicts=257
+[PERSETCONFLICT] partition=0 set=458 conflicts=182
+[PERSETCONFLICT] partition=0 set=459 conflicts=236
+[PERSETCONFLICT] partition=0 set=460 conflicts=197
+[PERSETCONFLICT] partition=0 set=461 conflicts=289
+[PERSETCONFLICT] partition=0 set=462 conflicts=429
+[PERSETCONFLICT] partition=0 set=463 conflicts=337
+[PERSETCONFLICT] partition=0 set=464 conflicts=385
+[PERSETCONFLICT] partition=0 set=465 conflicts=542
+[PERSETCONFLICT] partition=0 set=466 conflicts=158
+[PERSETCONFLICT] partition=0 set=467 conflicts=315
+[PERSETCONFLICT] partition=0 set=468 conflicts=459
+[PERSETCONFLICT] partition=0 set=469 conflicts=436
+[PERSETCONFLICT] partition=0 set=470 conflicts=210
+[PERSETCONFLICT] partition=0 set=471 conflicts=360
+[PERSETCONFLICT] partition=0 set=472 conflicts=280
+[PERSETCONFLICT] partition=0 set=473 conflicts=528
+[PERSETCONFLICT] partition=0 set=474 conflicts=390
+[PERSETCONFLICT] partition=0 set=475 conflicts=237
+[PERSETCONFLICT] partition=0 set=476 conflicts=207
+[PERSETCONFLICT] partition=0 set=477 conflicts=241
+[PERSETCONFLICT] partition=0 set=478 conflicts=229
+[PERSETCONFLICT] partition=0 set=479 conflicts=297
+[PERSETCONFLICT] partition=0 set=480 conflicts=336
+[PERSETCONFLICT] partition=0 set=481 conflicts=362
+[PERSETCONFLICT] partition=0 set=482 conflicts=337
+[PERSETCONFLICT] partition=0 set=483 conflicts=288
+[PERSETCONFLICT] partition=0 set=484 conflicts=260
+[PERSETCONFLICT] partition=0 set=485 conflicts=369
+[PERSETCONFLICT] partition=0 set=486 conflicts=436
+[PERSETCONFLICT] partition=0 set=487 conflicts=437
+[PERSETCONFLICT] partition=0 set=488 conflicts=291
+[PERSETCONFLICT] partition=0 set=489 conflicts=279
+[PERSETCONFLICT] partition=0 set=490 conflicts=137
+[PERSETCONFLICT] partition=0 set=491 conflicts=573
+[PERSETCONFLICT] partition=0 set=492 conflicts=216
+[PERSETCONFLICT] partition=0 set=493 conflicts=460
+[PERSETCONFLICT] partition=0 set=494 conflicts=193
+[PERSETCONFLICT] partition=0 set=495 conflicts=215
+[PERSETCONFLICT] partition=0 set=496 conflicts=545
+[PERSETCONFLICT] partition=0 set=497 conflicts=256
+[PERSETCONFLICT] partition=0 set=498 conflicts=482
+[PERSETCONFLICT] partition=0 set=499 conflicts=154
+[PERSETCONFLICT] partition=0 set=500 conflicts=358
+[PERSETCONFLICT] partition=0 set=501 conflicts=354
+[PERSETCONFLICT] partition=0 set=502 conflicts=258
+[PERSETCONFLICT] partition=0 set=503 conflicts=323
+[PERSETCONFLICT] partition=0 set=504 conflicts=388
+[PERSETCONFLICT] partition=0 set=505 conflicts=381
+[PERSETCONFLICT] partition=0 set=506 conflicts=486
+[PERSETCONFLICT] partition=0 set=507 conflicts=494
+[PERSETCONFLICT] partition=0 set=508 conflicts=92
+[PERSETCONFLICT] partition=0 set=509 conflicts=348
+[PERSETCONFLICT] partition=0 set=510 conflicts=274
+[PERSETCONFLICT] partition=0 set=511 conflicts=31
+[PERSETCONFLICT] partition=1 numSets=64 total=6401
+[PERSETCONFLICT] partition=1 set=0 conflicts=56
+[PERSETCONFLICT] partition=1 set=1 conflicts=96
+[PERSETCONFLICT] partition=1 set=2 conflicts=97
+[PERSETCONFLICT] partition=1 set=3 conflicts=130
+[PERSETCONFLICT] partition=1 set=4 conflicts=73
+[PERSETCONFLICT] partition=1 set=5 conflicts=108
+[PERSETCONFLICT] partition=1 set=6 conflicts=86
+[PERSETCONFLICT] partition=1 set=7 conflicts=84
+[PERSETCONFLICT] partition=1 set=8 conflicts=95
+[PERSETCONFLICT] partition=1 set=9 conflicts=74
+[PERSETCONFLICT] partition=1 set=10 conflicts=103
+[PERSETCONFLICT] partition=1 set=11 conflicts=111
+[PERSETCONFLICT] partition=1 set=12 conflicts=62
+[PERSETCONFLICT] partition=1 set=13 conflicts=109
+[PERSETCONFLICT] partition=1 set=14 conflicts=74
+[PERSETCONFLICT] partition=1 set=15 conflicts=84
+[PERSETCONFLICT] partition=1 set=16 conflicts=135
+[PERSETCONFLICT] partition=1 set=17 conflicts=98
+[PERSETCONFLICT] partition=1 set=18 conflicts=98
+[PERSETCONFLICT] partition=1 set=19 conflicts=122
+[PERSETCONFLICT] partition=1 set=20 conflicts=83
+[PERSETCONFLICT] partition=1 set=21 conflicts=101
+[PERSETCONFLICT] partition=1 set=22 conflicts=73
+[PERSETCONFLICT] partition=1 set=23 conflicts=68
+[PERSETCONFLICT] partition=1 set=24 conflicts=95
+[PERSETCONFLICT] partition=1 set=25 conflicts=123
+[PERSETCONFLICT] partition=1 set=26 conflicts=87
+[PERSETCONFLICT] partition=1 set=27 conflicts=91
+[PERSETCONFLICT] partition=1 set=28 conflicts=88
+[PERSETCONFLICT] partition=1 set=29 conflicts=104
+[PERSETCONFLICT] partition=1 set=30 conflicts=122
+[PERSETCONFLICT] partition=1 set=31 conflicts=68
+[PERSETCONFLICT] partition=1 set=32 conflicts=84
+[PERSETCONFLICT] partition=1 set=33 conflicts=117
+[PERSETCONFLICT] partition=1 set=34 conflicts=128
+[PERSETCONFLICT] partition=1 set=35 conflicts=116
+[PERSETCONFLICT] partition=1 set=36 conflicts=104
+[PERSETCONFLICT] partition=1 set=37 conflicts=75
+[PERSETCONFLICT] partition=1 set=38 conflicts=91
+[PERSETCONFLICT] partition=1 set=39 conflicts=141
+[PERSETCONFLICT] partition=1 set=40 conflicts=103
+[PERSETCONFLICT] partition=1 set=41 conflicts=64
+[PERSETCONFLICT] partition=1 set=42 conflicts=78
+[PERSETCONFLICT] partition=1 set=43 conflicts=162
+[PERSETCONFLICT] partition=1 set=44 conflicts=78
+[PERSETCONFLICT] partition=1 set=45 conflicts=163
+[PERSETCONFLICT] partition=1 set=46 conflicts=72
+[PERSETCONFLICT] partition=1 set=47 conflicts=80
+[PERSETCONFLICT] partition=1 set=48 conflicts=114
+[PERSETCONFLICT] partition=1 set=49 conflicts=134
+[PERSETCONFLICT] partition=1 set=50 conflicts=95
+[PERSETCONFLICT] partition=1 set=51 conflicts=140
+[PERSETCONFLICT] partition=1 set=52 conflicts=133
+[PERSETCONFLICT] partition=1 set=53 conflicts=109
+[PERSETCONFLICT] partition=1 set=54 conflicts=61
+[PERSETCONFLICT] partition=1 set=55 conflicts=113
+[PERSETCONFLICT] partition=1 set=56 conflicts=60
+[PERSETCONFLICT] partition=1 set=57 conflicts=105
+[PERSETCONFLICT] partition=1 set=58 conflicts=124
+[PERSETCONFLICT] partition=1 set=59 conflicts=126
+[PERSETCONFLICT] partition=1 set=60 conflicts=115
+[PERSETCONFLICT] partition=1 set=61 conflicts=102
+[PERSETCONFLICT] partition=1 set=62 conflicts=104
+[PERSETCONFLICT] partition=1 set=63 conflicts=112
+[PERSETCONFLICT] END_REPORT
+
+ChampSim completed all CPUs
+
+Region of Interest Statistics
+
+CPU 0
+XXX cumulative-IPC 1.00092
+XXX instructions 50000000
+XXX cycles 49953814
+L1D TOTAL     ACCESS:   18166858  HIT:   17655444  MISS:     511414
+L1D LOAD      ACCESS:    6689814  HIT:    6502208  MISS:     187606
+L1D RFO       ACCESS:    5092910  HIT:    5008633  MISS:      84277
+L1D PREFETCH  ACCESS:    6384134  HIT:    6144603  MISS:     239531
+L1D WRITEBACK ACCESS:          0  HIT:          0  MISS:          0
+L1D PREFETCH  REQUESTED:    6717893  ISSUED:    6540647
+XXX L1D-USEFUL 148598
+XXX L1D-USELESS 91060
+L1D AVERAGE MISS LATENCY: 84.807 cycles
+L1I TOTAL     ACCESS:    8333177  HIT:    7831272  MISS:     501905
+L1I LOAD      ACCESS:    8333177  HIT:    7831272  MISS:     501905
+L1I RFO       ACCESS:          0  HIT:          0  MISS:          0
+L1I PREFETCH  ACCESS:          0  HIT:          0  MISS:          0
+L1I WRITEBACK ACCESS:          0  HIT:          0  MISS:          0
+L1I PREFETCH  REQUESTED:          0  ISSUED:          0
+XXX L1I-USEFUL 0
+XXX L1I-USELESS 0
+L1I AVERAGE MISS LATENCY: 30.1356 cycles
+L2C TOTAL     ACCESS:    1842672  HIT:    1383017  MISS:     459655
+L2C LOAD      ACCESS:     662076  HIT:     450560  MISS:     211516
+L2C RFO       ACCESS:      81239  HIT:      10662  MISS:      70577
+L2C PREFETCH  ACCESS:     891487  HIT:     714268  MISS:     177219
+L2C WRITEBACK ACCESS:     207870  HIT:     207527  MISS:        343
+L2C PREFETCH  REQUESTED:    1620882  ISSUED:    1620513
+XXX L2C-USEFUL 25103
+XXX L2C-USELESS 150363
+L2C AVERAGE MISS LATENCY: 99.7626 cycles
+LLC TOTAL     ACCESS:    1259892  HIT:     927583  MISS:     332309
+LLC LOAD      ACCESS:     205874  HIT:     154921  MISS:      50953
+LLC RFO       ACCESS:      70576  HIT:       6514  MISS:      64062
+LLC PREFETCH  ACCESS:     816818  HIT:     599875  MISS:     216943
+LLC WRITEBACK ACCESS:     166624  HIT:     166273  MISS:        351
+LLC PREFETCH  REQUESTED:          0  ISSUED:          0
+XXX LLC-USEFUL 43699
+XXX LLC-USELESS 170381
+LLC AVERAGE MISS LATENCY: 186.658 cycles
+Major fault: 0 Minor fault: 16697
+CPU 0 L1D next line prefetcher final stats
+
+DRAM Statistics
+ CHANNEL 0
+ RQ ROW_BUFFER_HIT:      94509  ROW_BUFFER_MISS:     237409
+ DBUS_CONGESTED:     202682
+ WQ ROW_BUFFER_HIT:      33891  ROW_BUFFER_MISS:     125463  FULL:          0
+
+ AVG_CONGESTED_CYCLE: 6
+
+CPU 0 Branch Prediction Accuracy: 97.0521% MPKI: 5.0269 Average ROB Occupancy at Mispredict: 82.4298
+
+XXX total_mispredicts 251345
+XXX total_target_mispredicts1 176830
+XXX total_target_mispredicts2 48225
+XXX total_direction_mispredicts 26290
+XXX mispredict_on_btb_hit 130080
+XXX NOT_BRANCH: 0
+XXX BRANCH_DIRECT_JUMP: 0
+XXX BRANCH_INDIRECT: 58183
+XXX BRANCH_CONDITIONAL: 0
+XXX BRANCH_DIRECT_CALL: 4
+XXX BRANCH_INDIRECT_CALL: 607
+XXX BRANCH_RETURN: 71286
+XXX BRANCH_OTHER: 0
+Branch types
+NOT_BRANCH: 41473401 82.9468%
+BRANCH_DIRECT_JUMP: 347939 0.695878%
+BRANCH_INDIRECT: 148210 0.29642%
+BRANCH_CONDITIONAL: 6817246 13.6345%
+BRANCH_DIRECT_CALL: 570722 1.14144%
+BRANCH_INDIRECT_CALL: 25133 0.050266%
+BRANCH_RETURN: 617121 1.23424%
+BRANCH_OTHER: 0 0%
+
+XXX BTB_reads: 3061356
+XXX BTB_writes: 4680029
+XXX PageBTB_reads: 0
+XXX PageBTB_writes: 0
+XXX PageBTB_readsBeforeWrite: 0
+XXX RegionBTB_reads: 0
+XXX RegionBTB_writes: 0
+XXX RegionBTB_readsBeforeWrite: 0
+XXX BTB_4D_Hits 979901
+XXX BTB_6D_Hits 344451
+XXX BTB_8D_Hits 542812
+XXX BTB_12D_Hits 161239
+XXX BTB_18D_Hits 485812
+XXX BTB_25D_Hits 215017
+XXX BTB_46D_Hits 2116
+XXX BTB_Ret_Hits 603584
+XXX BTB_4D_Misses 24667
+XXX BTB_6D_Misses 5939
+XXX BTB_8D_Misses 12489
+XXX BTB_12D_Misses 9148
+XXX BTB_18D_Misses 6724
+XXX BTB_25D_Misses 10611
+XXX BTB_46D_Misses 11856
+XXX BTB_Ret_Misses 13537
+XXX Num_unique_branches 17930

@@ -1,0 +1,63 @@
+========================================
+Task 3: Per-Set Conflict Analysis
+========================================
+
+----------------------------------------
+Processing 512 sets...
+----------------------------------------
+Partition config after sed:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(512, 7);
+  btb_partition[1].init_btb(64, 1);
+Building...
+LLC Prefetcher: no
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_task3_512sets
+Running simulation on server_001...
+Simulation complete!
+Per-set conflict preview (first 5 sets of partition 0):
+[PERSETCONFLICT] partition=0 set=0 conflicts=252
+[PERSETCONFLICT] partition=0 set=1 conflicts=369
+[PERSETCONFLICT] partition=0 set=2 conflicts=349
+[PERSETCONFLICT] partition=0 set=3 conflicts=491
+[PERSETCONFLICT] partition=0 set=4 conflicts=123
+Summary line:
+[PERSETCONFLICT] partition=0 numSets=512 total=168577
+
+----------------------------------------
+Processing 1024 sets...
+----------------------------------------
+Partition config after sed:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(1024, 7);
+  btb_partition[1].init_btb(64, 1);
+Building...
+LLC Prefetcher: no
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_task3_1024sets
+Running simulation on server_001...
+Simulation complete!
+Per-set conflict preview (first 5 sets of partition 0):
+[PERSETCONFLICT] partition=0 set=0 conflicts=61
+[PERSETCONFLICT] partition=0 set=1 conflicts=99
+[PERSETCONFLICT] partition=0 set=2 conflicts=5
+[PERSETCONFLICT] partition=0 set=3 conflicts=228
+[PERSETCONFLICT] partition=0 set=4 conflicts=0
+Summary line:
+[PERSETCONFLICT] partition=0 numSets=1024 total=61983
+
+✓ Restored original convBTB.btb
+
+========================================
+Task 3 simulations complete!
+Results in: /home/tusha/task3_results
+========================================
+total 96K
+-rw-r--r-- 1 tusha tusha 59K Apr  4 06:27 persetconflict_1024sets.txt
+-rw-r--r-- 1 tusha tusha 35K Apr  4 06:23 persetconflict_512sets.txt

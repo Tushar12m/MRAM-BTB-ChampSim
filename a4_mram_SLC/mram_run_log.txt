@@ -1,0 +1,14 @@
+Found 35 server traces
+Running MRAM simulations...
+
+=== Set size: 512 ===
+  Completed: 35 / 35 traces
+=== Set size: 1024 ===
+  Completed: 35 / 35 traces
+=== Set size: 2048 ===
+  Completed: 35 / 35 traces
+=== Set size: 4096 ===
+  Completed: 35 / 35 traces
+
+=== All MRAM simulations complete ===
+Results in: /home/tusha/mram_results

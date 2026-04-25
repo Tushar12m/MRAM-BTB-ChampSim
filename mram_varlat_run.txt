@@ -1,0 +1,40 @@
+Found 35 server traces
+Running MRAM Variable Latency simulations...
+
+=== 512 sets (write latency = +3 cycles) ===
+  Completed: 35/35 traces
+  Verification (server_001):
+[MRAM-VAR] Configured sets: 512
+[MRAM-VAR] Write latency:   3 cycles
+  ✓ Latency verified: 3 cycles (expected 3)
+
+=== 1024 sets (write latency = +4 cycles) ===
+  Completed: 35/35 traces
+  Verification (server_001):
+[MRAM-VAR] Configured sets: 1024
+[MRAM-VAR] Write latency:   4 cycles
+  ✓ Latency verified: 4 cycles (expected 4)
+
+=== 2048 sets (write latency = +5 cycles) ===
+  Completed: 35/35 traces
+  Verification (server_001):
+[MRAM-VAR] Configured sets: 2048
+[MRAM-VAR] Write latency:   5 cycles
+  ✓ Latency verified: 5 cycles (expected 5)
+
+=== 4096 sets (write latency = +6 cycles) ===
+  Completed: 35/35 traces
+  Verification (server_001):
+[MRAM-VAR] Configured sets: 4096
+[MRAM-VAR] Write latency:   6 cycles
+  ✓ Latency verified: 6 cycles (expected 6)
+
+=== All MRAM Variable Latency simulations complete ===
+
+=== Summary verification ===
+MPKI should decrease as sets increase
+Write latency should increase as sets increase
+  sets=512: IPC=0.66349 MPKI=4.83152 latency=3 (expected 3) verify=
+  sets=1024: IPC=0.603577 MPKI=3.65774 latency=4 (expected 4) verify=
+  sets=2048: IPC=0.549438 MPKI=3.23634 latency=5 (expected 5) verify=
+  sets=4096: IPC=0.502574 MPKI=3.22356 latency=6 (expected 6) verify=

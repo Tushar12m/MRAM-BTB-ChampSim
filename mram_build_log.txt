@@ -1,0 +1,73 @@
+Verifying convBTB_mram.btb has MRAM modifications...
+  MRAM-related lines found: 8 (need at least 4)
+  ✓ File looks correct
+
+Building MRAM binaries (512 to 4096 sets, 8 ways)...
+
+==============================
+Building: 512 sets, 8 ways
+==============================
+Partition config after injection:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(512, 8);
+  btb_partition[1].init_btb(64, 1);
+Building...
+LLC Prefetcher: no
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_mram_512sets
+
+==============================
+Building: 1024 sets, 8 ways
+==============================
+Partition config after injection:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(1024, 8);
+  btb_partition[1].init_btb(64, 1);
+Building...
+LLC Prefetcher: no
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_mram_1024sets
+
+==============================
+Building: 2048 sets, 8 ways
+==============================
+Partition config after injection:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(2048, 8);
+  btb_partition[1].init_btb(64, 1);
+Building...
+LLC Prefetcher: no
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_mram_2048sets
+
+==============================
+Building: 4096 sets, 8 ways
+==============================
+Partition config after injection:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(4096, 8);
+  btb_partition[1].init_btb(64, 1);
+Building...
+LLC Prefetcher: no
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_mram_4096sets
+
+✓ Restored original convBTB.btb
+
+=== Build Summary ===
+-rwxr-xr-x 1 tusha tusha 2139464 Apr  8 10:06 bin/champsim_mram_1024sets
+-rwxr-xr-x 1 tusha tusha 2139464 Apr  8 10:07 bin/champsim_mram_2048sets
+-rwxr-xr-x 1 tusha tusha 2139464 Apr  8 10:08 bin/champsim_mram_4096sets
+-rwxr-xr-x 1 tusha tusha 2139464 Apr  8 10:06 bin/champsim_mram_512sets

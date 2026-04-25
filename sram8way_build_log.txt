@@ -1,0 +1,110 @@
+Building SRAM 8-way binaries...
+
+==============================
+Building SRAM 8-way: 64 sets
+==============================
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(64, 8);
+  btb_partition[1].init_btb(64, 1);
+Building...
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_sram8way_64sets
+
+==============================
+Building SRAM 8-way: 128 sets
+==============================
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(128, 8);
+  btb_partition[1].init_btb(64, 1);
+Building...
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_sram8way_128sets
+
+==============================
+Building SRAM 8-way: 256 sets
+==============================
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(256, 8);
+  btb_partition[1].init_btb(64, 1);
+Building...
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_sram8way_256sets
+
+==============================
+Building SRAM 8-way: 512 sets
+==============================
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(512, 8);
+  btb_partition[1].init_btb(64, 1);
+Building...
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_sram8way_512sets
+
+==============================
+Building SRAM 8-way: 1024 sets
+==============================
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(1024, 8);
+  btb_partition[1].init_btb(64, 1);
+Building...
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_sram8way_1024sets
+
+==============================
+Building SRAM 8-way: 2048 sets
+==============================
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(2048, 8);
+  btb_partition[1].init_btb(64, 1);
+Building...
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_sram8way_2048sets
+
+==============================
+Building SRAM 8-way: 4096 sets
+==============================
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(4096, 8);
+  btb_partition[1].init_btb(64, 1);
+Building...
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_sram8way_4096sets
+
+✓ Restored original convBTB.btb
+
+=== All SRAM 8-way binaries ===
+-rwxr-xr-x 1 tusha tusha 2133160 Apr  7 13:50 bin/champsim_sram8way_1024sets
+-rwxr-xr-x 1 tusha tusha 2133152 Apr  7 13:50 bin/champsim_sram8way_128sets
+-rwxr-xr-x 1 tusha tusha 2133160 Apr  7 13:51 bin/champsim_sram8way_2048sets
+-rwxr-xr-x 1 tusha tusha 2133160 Apr  7 13:50 bin/champsim_sram8way_256sets
+-rwxr-xr-x 1 tusha tusha 2133160 Apr  7 13:51 bin/champsim_sram8way_4096sets
+-rwxr-xr-x 1 tusha tusha 2133160 Apr  7 13:50 bin/champsim_sram8way_512sets
+-rwxr-xr-x 1 tusha tusha 2133152 Apr  7 13:49 bin/champsim_sram8way_64sets

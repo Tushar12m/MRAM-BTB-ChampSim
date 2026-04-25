@@ -1,0 +1,144 @@
+Initialize SIGNATURE TABLE
+ST_SET: 1
+ST_WAY: 256
+ST_TAG_BIT: 16
+ST_TAG_MASK: ffff
+
+Initialize PATTERN TABLE
+PT_SET: 512
+PT_WAY: 4
+SIG_DELTA_BIT: 7
+C_SIG_BIT: 4
+C_DELTA_BIT: 4
+
+Initialize PREFETCH FILTER
+FILTER_SET: 1024
+
+*** ChampSim Multicore Out-of-Order Simulator ***
+
+Warmup Instructions: 10000000
+Simulation Instructions: 50000000
+Number of CPUs: 1
+LLC sets: 2048
+LLC ways: 16
+Off-chip DRAM Size: 4096 MB Channels: 1 Width: 64-bit Data Rate: 3200 MT/s
+
+CPU 0 runs /home/tusha/ChampSim-master-BTBX/dpc3_traces/ipc1_public/server_025.champsimtrace.xz
+Basic BTB sets: 512 ways: 4 indirect buffer size: 4096 RAS size: 64
+CPU 0 L1D next line prefetcher
+Heartbeat CPU 0 instructions: 10000003 cycles: 3534524 heartbeat IPC: 2.82924 cumulative IPC: 2.82924 (Simulation time: 0 hr 0 min 53 sec) 
+
+Warmup complete CPU 0 instructions: 10000003 cycles: 3534524 (Simulation time: 0 hr 0 min 53 sec) 
+
+Heartbeat CPU 0 instructions: 20000002 cycles: 20343801 heartbeat IPC: 0.59491 cumulative IPC: 0.59491 (Simulation time: 0 hr 1 min 43 sec) 
+Heartbeat CPU 0 instructions: 30000001 cycles: 36948475 heartbeat IPC: 0.60224 cumulative IPC: 0.598552 (Simulation time: 0 hr 2 min 31 sec) 
+Heartbeat CPU 0 instructions: 40000001 cycles: 53732200 heartbeat IPC: 0.595815 cumulative IPC: 0.597637 (Simulation time: 0 hr 3 min 21 sec) 
+Heartbeat CPU 0 instructions: 50000001 cycles: 70458452 heartbeat IPC: 0.597863 cumulative IPC: 0.597694 (Simulation time: 0 hr 4 min 10 sec) 
+Heartbeat CPU 0 instructions: 60000002 cycles: 87101549 heartbeat IPC: 0.60085 cumulative IPC: 0.598322 (Simulation time: 0 hr 5 min 0 sec) 
+Finished CPU 0 instructions: 50000000 cycles: 83567026 cumulative IPC: 0.598322 (Simulation time: 0 hr 5 min 0 sec) 
+
+ChampSim completed all CPUs
+
+Region of Interest Statistics
+
+CPU 0
+XXX cumulative-IPC 0.598322
+XXX instructions 50000000
+XXX cycles 83567026
+L1D TOTAL     ACCESS:   23121093  HIT:   21493982  MISS:    1627111
+L1D LOAD      ACCESS:    8476392  HIT:    7792616  MISS:     683776
+L1D RFO       ACCESS:    6435541  HIT:    6150188  MISS:     285353
+L1D PREFETCH  ACCESS:    8209160  HIT:    7551178  MISS:     657982
+L1D WRITEBACK ACCESS:          0  HIT:          0  MISS:          0
+L1D PREFETCH  REQUESTED:    8521273  ISSUED:    8408053
+XXX L1D-USEFUL 168650
+XXX L1D-USELESS 489310
+L1D AVERAGE MISS LATENCY: 21.8544 cycles
+L1I TOTAL     ACCESS:    9097577  HIT:    6328776  MISS:    2768801
+L1I LOAD      ACCESS:    9097577  HIT:    6328776  MISS:    2768801
+L1I RFO       ACCESS:          0  HIT:          0  MISS:          0
+L1I PREFETCH  ACCESS:          0  HIT:          0  MISS:          0
+L1I WRITEBACK ACCESS:          0  HIT:          0  MISS:          0
+L1I PREFETCH  REQUESTED:          0  ISSUED:          0
+XXX L1I-USEFUL 0
+XXX L1I-USELESS 0
+L1I AVERAGE MISS LATENCY: 18.1911 cycles
+L2C TOTAL     ACCESS:    7130675  HIT:    6442433  MISS:     688242
+L2C LOAD      ACCESS:    3410092  HIT:    2932484  MISS:     477608
+L2C RFO       ACCESS:     282446  HIT:     193394  MISS:      89052
+L2C PREFETCH  ACCESS:    2870481  HIT:    2749987  MISS:     120494
+L2C WRITEBACK ACCESS:     567656  HIT:     566568  MISS:       1088
+L2C PREFETCH  REQUESTED:    4092712  ISSUED:    4092687
+XXX L2C-USEFUL 10812
+XXX L2C-USELESS 109631
+L2C AVERAGE MISS LATENCY: 34.921 cycles
+LLC TOTAL     ACCESS:    2198742  HIT:    2165403  MISS:      33339
+LLC LOAD      ACCESS:     477423  HIT:     473029  MISS:       4394
+LLC RFO       ACCESS:      89052  HIT:      75291  MISS:      13761
+LLC PREFETCH  ACCESS:    1486998  HIT:    1471933  MISS:      15065
+LLC WRITEBACK ACCESS:     145269  HIT:     145150  MISS:        119
+LLC PREFETCH  REQUESTED:          0  ISSUED:          0
+XXX LLC-USEFUL 1732
+XXX LLC-USELESS 9419
+LLC AVERAGE MISS LATENCY: 141.007 cycles
+Major fault: 0 Minor fault: 2163
+CPU 0 L1D next line prefetcher final stats
+
+DRAM Statistics
+ CHANNEL 0
+ RQ ROW_BUFFER_HIT:      14491  ROW_BUFFER_MISS:      18690
+ DBUS_CONGESTED:      14207
+ WQ ROW_BUFFER_HIT:        665  ROW_BUFFER_MISS:       6809  FULL:          0
+
+ AVG_CONGESTED_CYCLE: 5
+
+CPU 0 Branch Prediction Accuracy: 79.2363% MPKI: 37.9633 Average ROB Occupancy at Mispredict: 29.6307
+
+XXX total_mispredicts 1898164
+XXX total_target_mispredicts1 1247105
+XXX total_target_mispredicts2 638846
+XXX total_direction_mispredicts 12213
+XXX mispredict_on_btb_hit 160699
+XXX NOT_BRANCH: 0
+XXX BRANCH_DIRECT_JUMP: 1
+XXX BRANCH_INDIRECT: 16681
+XXX BRANCH_CONDITIONAL: 0
+XXX BRANCH_DIRECT_CALL: 0
+XXX BRANCH_INDIRECT_CALL: 17143
+XXX BRANCH_RETURN: 126874
+XXX BRANCH_OTHER: 0
+Branch types
+NOT_BRANCH: 40857904 81.7158%
+BRANCH_DIRECT_JUMP: 527165 1.05433%
+BRANCH_INDIRECT: 205601 0.411202%
+BRANCH_CONDITIONAL: 6180689 12.3614%
+BRANCH_DIRECT_CALL: 939434 1.87887%
+BRANCH_INDIRECT_CALL: 174709 0.349418%
+BRANCH_RETURN: 1114152 2.2283%
+BRANCH_OTHER: 0 0%
+
+XXX BTB_reads: 22820580
+XXX BTB_writes: 4896164
+XXX PageBTB_reads: 0
+XXX PageBTB_writes: 0
+XXX PageBTB_readsBeforeWrite: 0
+XXX RegionBTB_reads: 0
+XXX RegionBTB_writes: 0
+XXX RegionBTB_readsBeforeWrite: 0
+XXX BTB_4D_Hits 620816
+XXX BTB_6D_Hits 564351
+XXX BTB_8D_Hits 793515
+XXX BTB_12D_Hits 269896
+XXX BTB_18D_Hits 242780
+XXX BTB_25D_Hits 229760
+XXX BTB_46D_Hits 130056
+XXX BTB_Ret_Hits 789712
+XXX BTB_4D_Misses 167665
+XXX BTB_6D_Misses 114905
+XXX BTB_8D_Misses 242873
+XXX BTB_12D_Misses 210253
+XXX BTB_18D_Misses 138355
+XXX BTB_25D_Misses 237658
+XXX BTB_46D_Misses 289090
+XXX BTB_Ret_Misses 324440
+XXX Num_unique_branches 10132

@@ -1,0 +1,103 @@
+Building conflict-instrumented binaries...
+
+==============================
+Building for 64 sets...
+==============================
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(64, 7);
+  btb_partition[1].init_btb(64, 1);
+      |                 ^~~~~~~~~~~~~~
+make: *** [Makefile:52: obj/src/main.o] Error 1
+
+[1mChampSim build FAILED!
+
+✗ BUILD FAILED for 64 sets!
+
+==============================
+Building for 128 sets...
+==============================
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(128, 7);
+  btb_partition[1].init_btb(64, 1);
+      |                 ^~~~~~~~~~~~~~
+make: *** [Makefile:52: obj/src/main.o] Error 1
+
+[1mChampSim build FAILED!
+
+✗ BUILD FAILED for 128 sets!
+
+==============================
+Building for 256 sets...
+==============================
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(256, 7);
+  btb_partition[1].init_btb(64, 1);
+      |                 ^~~~~~~~~~~~~~
+make: *** [Makefile:52: obj/src/main.o] Error 1
+
+[1mChampSim build FAILED!
+
+✗ BUILD FAILED for 256 sets!
+
+==============================
+Building for 512 sets...
+==============================
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(512, 7);
+  btb_partition[1].init_btb(64, 1);
+      |                 ^~~~~~~~~~~~~~
+make: *** [Makefile:52: obj/src/main.o] Error 1
+
+[1mChampSim build FAILED!
+
+✗ BUILD FAILED for 512 sets!
+
+==============================
+Building for 1024 sets...
+==============================
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(1024, 7);
+  btb_partition[1].init_btb(64, 1);
+      |                 ^~~~~~~~~~~~~~
+make: *** [Makefile:52: obj/src/main.o] Error 1
+
+[1mChampSim build FAILED!
+
+✗ BUILD FAILED for 1024 sets!
+
+==============================
+Building for 2048 sets...
+==============================
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(2048, 7);
+  btb_partition[1].init_btb(64, 1);
+      |                 ^~~~~~~~~~~~~~
+make: *** [Makefile:52: obj/src/main.o] Error 1
+
+[1mChampSim build FAILED!
+
+✗ BUILD FAILED for 2048 sets!
+
+==============================
+Building for 4096 sets...
+==============================
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(4096, 7);
+  btb_partition[1].init_btb(64, 1);
+      |                 ^~~~~~~~~~~~~~
+make: *** [Makefile:52: obj/src/main.o] Error 1
+
+[1mChampSim build FAILED!
+
+✗ BUILD FAILED for 4096 sets!
+
+
+=== All builds complete ===
+ls: cannot access 'bin/champsim_conflict_*': No such file or directory

@@ -1,0 +1,119 @@
+========================================
+TASK 2: Conflict Analysis
+Trace: server_001
+Set sizes: 64 128 256 512 1024 2048 4096
+========================================
+
+========================================
+Processing 64 sets...
+========================================
+Partition 0 config:
+  btb_partition[0].init_btb(64, 7);
+Building...
+✓ Built successfully
+Running simulation...
+Results for 64 sets:
+[CONFLICT] Partition=0 sets=64 total=682608 avg_per_set=10665.8 max=37847 max_set=1 min=3721
+[CONFLICT] Partition=1 sets=64 total=96160 avg_per_set=1502.5 max=5402 max_set=1 min=542
+[CONFLICT] GRAND_TOTAL=778768
+MPKI: 10.9486
+
+========================================
+Processing 128 sets...
+========================================
+Partition 0 config:
+  btb_partition[0].init_btb(128, 7);
+Building...
+✓ Built successfully
+Running simulation...
+Results for 128 sets:
+[CONFLICT] Partition=0 sets=128 total=349832 avg_per_set=2733.06 max=10442 max_set=60 min=1362
+[CONFLICT] Partition=1 sets=64 total=31793 avg_per_set=496.766 max=1528 max_set=60 min=264
+[CONFLICT] GRAND_TOTAL=381625
+MPKI: 7.12582
+
+========================================
+Processing 256 sets...
+========================================
+Partition 0 config:
+  btb_partition[0].init_btb(256, 7);
+Building...
+✓ Built successfully
+Running simulation...
+Results for 256 sets:
+[CONFLICT] Partition=0 sets=256 total=251531 avg_per_set=982.543 max=2369 max_set=171 min=389
+[CONFLICT] Partition=1 sets=64 total=14458 avg_per_set=225.906 max=445 max_set=43 min=141
+[CONFLICT] GRAND_TOTAL=265989
+MPKI: 5.94218
+
+========================================
+Processing 512 sets...
+========================================
+Partition 0 config:
+  btb_partition[0].init_btb(512, 7);
+Building...
+✓ Built successfully
+Running simulation...
+Results for 512 sets:
+[CONFLICT] Partition=0 sets=512 total=168577 avg_per_set=329.252 max=936 max_set=208 min=0
+[CONFLICT] Partition=1 sets=64 total=6401 avg_per_set=100.016 max=163 max_set=45 min=56
+[CONFLICT] GRAND_TOTAL=174978
+MPKI: 5.0269
+
+========================================
+Processing 1024 sets...
+========================================
+Partition 0 config:
+  btb_partition[0].init_btb(1024, 7);
+Building...
+✓ Built successfully
+Running simulation...
+Results for 1024 sets:
+[CONFLICT] Partition=0 sets=1024 total=61983 avg_per_set=60.5303 max=379 max_set=676 min=0
+[CONFLICT] Partition=1 sets=64 total=2624 avg_per_set=41 max=97 max_set=45 min=4
+[CONFLICT] GRAND_TOTAL=64607
+MPKI: 3.88646
+
+========================================
+Processing 2048 sets...
+========================================
+Partition 0 config:
+  btb_partition[0].init_btb(2048, 7);
+Building...
+✓ Built successfully
+Running simulation...
+Results for 2048 sets:
+[CONFLICT] Partition=0 sets=2048 total=3496 avg_per_set=1.70703 max=242 max_set=676 min=0
+[CONFLICT] Partition=1 sets=64 total=395 avg_per_set=6.17188 max=35 max_set=36 min=0
+[CONFLICT] GRAND_TOTAL=3891
+MPKI: 3.26292
+
+========================================
+Processing 4096 sets...
+========================================
+Partition 0 config:
+  btb_partition[0].init_btb(4096, 7);
+Building...
+✓ Built successfully
+Running simulation...
+Results for 4096 sets:
+[CONFLICT] Partition=0 sets=4096 total=26 avg_per_set=0.00634766 max=12 max_set=1926 min=0
+[CONFLICT] Partition=1 sets=64 total=6 avg_per_set=0.09375 max=4 max_set=25 min=0
+[CONFLICT] GRAND_TOTAL=32
+MPKI: 3.22366
+
+✓ Restored original convBTB.btb
+
+========================================
+ALL TASK 2 EXPERIMENTS COMPLETE!
+Results saved in: /home/tusha/conflict_results
+========================================
+
+=== CONFLICT SUMMARY ===
+Sets=64: Total=778768 Avg/Set=10665.8 Max/Set=37847
+Sets=128: Total=381625 Avg/Set=2733.06 Max/Set=10442
+Sets=256: Total=265989 Avg/Set=982.543 Max/Set=2369
+Sets=512: Total=174978 Avg/Set=329.252 Max/Set=936
+Sets=1024: Total=64607 Avg/Set=60.5303 Max/Set=379
+Sets=2048: Total=3891 Avg/Set=1.70703 Max/Set=242
+Sets=4096: Total=32 Avg/Set=0.00634766 Max/Set=12

@@ -1,0 +1,86 @@
+MLC modification check: found 28 relevant lines (need ≥6)
+main.cc modification check: found 6 relevant lines (need ≥3)
+
+Building MRAM MLC CSM Variable Latency binaries...
+
+==============================
+Building: 512 sets
+  Expected: soft=+3, hard=+7
+  Ways: 16 (0-7 soft, 8-15 hard)
+==============================
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(512, 16);
+  btb_partition[1].init_btb(64, 1);
+✓ Set size and ways verified
+Building...
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_mlc_varlat_512sets
+
+==============================
+Building: 1024 sets
+  Expected: soft=+4, hard=+9
+  Ways: 16 (0-7 soft, 8-15 hard)
+==============================
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(1024, 16);
+  btb_partition[1].init_btb(64, 1);
+✓ Set size and ways verified
+Building...
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_mlc_varlat_1024sets
+
+==============================
+Building: 2048 sets
+  Expected: soft=+5, hard=+11
+  Ways: 16 (0-7 soft, 8-15 hard)
+==============================
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(2048, 16);
+  btb_partition[1].init_btb(64, 1);
+✓ Set size and ways verified
+Building...
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_mlc_varlat_2048sets
+
+==============================
+Building: 4096 sets
+  Expected: soft=+6, hard=+13
+  Ways: 16 (0-7 soft, 8-15 hard)
+==============================
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(4096, 16);
+  btb_partition[1].init_btb(64, 1);
+✓ Set size and ways verified
+Building...
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_mlc_varlat_4096sets
+
+✓ Restored clean convBTB.btb
+
+=== All MLC Binaries Built ===
+-rwxr-xr-x 1 tusha tusha 2166104 Apr 14 07:05 bin/champsim_mlc_varlat_1024sets
+-rwxr-xr-x 1 tusha tusha 2166104 Apr 14 07:05 bin/champsim_mlc_varlat_2048sets
+-rwxr-xr-x 1 tusha tusha 2166104 Apr 14 07:05 bin/champsim_mlc_varlat_4096sets
+-rwxr-xr-x 1 tusha tusha 2166104 Apr 14 07:04 bin/champsim_mlc_varlat_512sets
+
+=== Quick sanity check: all binaries are executable ===
+  ✓ champsim_mlc_varlat_512sets
+  ✓ champsim_mlc_varlat_1024sets
+  ✓ champsim_mlc_varlat_2048sets
+  ✓ champsim_mlc_varlat_4096sets

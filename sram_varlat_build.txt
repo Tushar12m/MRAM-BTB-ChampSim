@@ -1,0 +1,48 @@
+Building SRAM Variable Latency binaries...
+=== 512 sets (expected latency: +1) ===
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(512, 8);
+  btb_partition[1].init_btb(64, 1);
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: champsim_sram_varlat_512sets
+
+=== 1024 sets (expected latency: +2) ===
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(1024, 8);
+  btb_partition[1].init_btb(64, 1);
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: champsim_sram_varlat_1024sets
+
+=== 2048 sets (expected latency: +3) ===
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(2048, 8);
+  btb_partition[1].init_btb(64, 1);
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: champsim_sram_varlat_2048sets
+
+=== 4096 sets (expected latency: +4) ===
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(4096, 8);
+  btb_partition[1].init_btb(64, 1);
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: champsim_sram_varlat_4096sets
+
+✓ Restored clean convBTB.btb
+
+=== SRAM Variable Latency Binaries ===
+bin/champsim_sram_varlat_1024sets
+bin/champsim_sram_varlat_2048sets
+bin/champsim_sram_varlat_4096sets
+bin/champsim_sram_varlat_512sets

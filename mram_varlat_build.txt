@@ -1,0 +1,73 @@
+Building MRAM Variable Latency binaries...
+
+==============================
+Building: 512 sets (expected latency: 3)
+==============================
+Partition config after sed:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(512, 8);
+  btb_partition[1].init_btb(64, 1);
+Building...
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_mram_varlat_512sets
+  Binary is executable ✓
+  Expected runtime latency: 3 cycles
+
+==============================
+Building: 1024 sets (expected latency: 4)
+==============================
+Partition config after sed:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(1024, 8);
+  btb_partition[1].init_btb(64, 1);
+Building...
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_mram_varlat_1024sets
+  Binary is executable ✓
+  Expected runtime latency: 4 cycles
+
+==============================
+Building: 2048 sets (expected latency: 5)
+==============================
+Partition config after sed:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(2048, 8);
+  btb_partition[1].init_btb(64, 1);
+Building...
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_mram_varlat_2048sets
+  Binary is executable ✓
+  Expected runtime latency: 5 cycles
+
+==============================
+Building: 4096 sets (expected latency: 6)
+==============================
+Partition config after sed:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(4096, 8);
+  btb_partition[1].init_btb(64, 1);
+Building...
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: bin/champsim_mram_varlat_4096sets
+  Binary is executable ✓
+  Expected runtime latency: 6 cycles
+
+✓ Restored clean convBTB.btb
+
+=== All MRAM Variable Latency Binaries ===
+-rwxr-xr-x 1 tusha tusha 2145240 Apr 11 14:16 bin/champsim_mram_varlat_1024sets
+-rwxr-xr-x 1 tusha tusha 2145240 Apr 11 14:17 bin/champsim_mram_varlat_2048sets
+-rwxr-xr-x 1 tusha tusha 2145240 Apr 11 14:17 bin/champsim_mram_varlat_4096sets
+-rwxr-xr-x 1 tusha tusha 2145240 Apr 11 14:16 bin/champsim_mram_varlat_512sets

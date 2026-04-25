@@ -1,0 +1,8 @@
+# Ignore ChampSim traces
+*.xz
+*.trace
+
+# Ignore compiled binaries and object files
+bin/
+*.o
+champsim_binary

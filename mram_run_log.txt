@@ -1,0 +1,161 @@
+Found 35 server traces
+Starting MRAM simulations (512-4096 sets)...
+
+=== Set size: 512 (8 ways, +3 cycle write latency) ===
+  Skip (done): server_001
+  Skip (done): server_002
+  Skip (done): server_003
+  Skip (done): server_004
+  Skip (done): server_009
+  Skip (done): server_010
+  Skip (done): server_011
+  Skip (done): server_012
+  Skip (done): server_013
+  Skip (done): server_014
+  Skip (done): server_015
+  Skip (done): server_016
+  Skip (done): server_017
+  Skip (done): server_018
+  Skip (done): server_019
+  Skip (done): server_020
+  Skip (done): server_021
+  Skip (done): server_022
+  Skip (done): server_023
+  Skip (done): server_024
+  Skip (done): server_025
+  Skip (done): server_026
+  Skip (done): server_027
+  Skip (done): server_028
+  Skip (done): server_029
+  Skip (done): server_030
+  Skip (done): server_031
+  Skip (done): server_032
+  Skip (done): server_033
+  Skip (done): server_034
+  Skip (done): server_035
+  Skip (done): server_036
+  Skip (done): server_037
+  Skip (done): server_038
+  Skip (done): server_039
+  Completed: 35 / 35 traces
+
+=== Set size: 1024 (8 ways, +3 cycle write latency) ===
+  Skip (done): server_001
+  Skip (done): server_002
+  Skip (done): server_003
+  Skip (done): server_004
+  Skip (done): server_009
+  Skip (done): server_010
+  Skip (done): server_011
+  Skip (done): server_012
+  Skip (done): server_013
+  Skip (done): server_014
+  Skip (done): server_015
+  Skip (done): server_016
+  Skip (done): server_017
+  Skip (done): server_018
+  Skip (done): server_019
+  Skip (done): server_020
+  Skip (done): server_021
+  Skip (done): server_022
+  Skip (done): server_023
+  Skip (done): server_024
+  Skip (done): server_025
+  Skip (done): server_026
+  Skip (done): server_027
+  Skip (done): server_028
+  Skip (done): server_029
+  Skip (done): server_030
+  Skip (done): server_031
+  Skip (done): server_032
+  Skip (done): server_033
+  Skip (done): server_034
+  Skip (done): server_035
+  Skip (done): server_036
+  Skip (done): server_037
+  Skip (done): server_038
+  Skip (done): server_039
+  Completed: 35 / 35 traces
+
+=== Set size: 2048 (8 ways, +3 cycle write latency) ===
+  Skip (done): server_001
+  Skip (done): server_002
+  Skip (done): server_003
+  Skip (done): server_004
+  Skip (done): server_009
+  Skip (done): server_010
+  Skip (done): server_011
+  Skip (done): server_012
+  Skip (done): server_013
+  Skip (done): server_014
+  Skip (done): server_015
+  Skip (done): server_016
+  Skip (done): server_017
+  Skip (done): server_018
+  Skip (done): server_019
+  Skip (done): server_020
+  Skip (done): server_021
+  Skip (done): server_022
+  Skip (done): server_023
+  Skip (done): server_024
+  Skip (done): server_025
+  Skip (done): server_026
+  Skip (done): server_027
+  Skip (done): server_028
+  Skip (done): server_029
+  Skip (done): server_030
+  Skip (done): server_031
+  Skip (done): server_032
+  Skip (done): server_033
+  Skip (done): server_034
+  Skip (done): server_035
+  Skip (done): server_036
+  Skip (done): server_037
+  Skip (done): server_038
+  Skip (done): server_039
+  Completed: 35 / 35 traces
+
+=== Set size: 4096 (8 ways, +3 cycle write latency) ===
+  Skip (done): server_001
+  Skip (done): server_002
+  Skip (done): server_003
+  Skip (done): server_004
+  Skip (done): server_009
+  Skip (done): server_010
+  Skip (done): server_011
+  Skip (done): server_012
+  Skip (done): server_013
+  Skip (done): server_014
+  Skip (done): server_015
+  Skip (done): server_016
+  Skip (done): server_017
+  Skip (done): server_018
+  Skip (done): server_019
+  Skip (done): server_020
+  Skip (done): server_021
+  Skip (done): server_022
+  Skip (done): server_023
+  Skip (done): server_024
+  Started: server_025
+  Started: server_026
+  Started: server_027
+  Started: server_028
+  Started: server_029
+  Started: server_030
+  Started: server_031
+  Started: server_032
+  Started: server_033
+  Started: server_034
+  Started: server_035
+  Started: server_036
+  Started: server_037
+  Started: server_038
+  Started: server_039
+  Completed: 35 / 35 traces
+
+=== All MRAM simulations complete ===
+Results: /home/tusha/mram_results
+sets_1024
+sets_2048
+sets_4096
+sets_512

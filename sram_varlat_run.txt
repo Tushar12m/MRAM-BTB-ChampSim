@@ -1,0 +1,64 @@
+Found 35 server traces
+Running SRAM Variable Latency simulations...
+
+=== 512 sets (write latency = +1 cycles) ===
+  Completed: 35/35 traces
+  [SRAM-VAR] lines from server_001:
+[SRAM-VAR] Configured sets: 512
+[SRAM-VAR] Write latency:   1 cycles
+[SRAM-VAR] ====== Variable Latency SRAM Report ======
+[SRAM-VAR] BTB main partition sets: 512
+[SRAM-VAR] Write latency this run:  1 cycles
+[SRAM-VAR] Total BTB writes:        8526371
+  ✗ Latency MISMATCH: got '1
+this', expected '1'
+
+=== 1024 sets (write latency = +2 cycles) ===
+  Completed: 35/35 traces
+  [SRAM-VAR] lines from server_001:
+[SRAM-VAR] Configured sets: 1024
+[SRAM-VAR] Write latency:   2 cycles
+[SRAM-VAR] ====== Variable Latency SRAM Report ======
+[SRAM-VAR] BTB main partition sets: 1024
+[SRAM-VAR] Write latency this run:  2 cycles
+[SRAM-VAR] Total BTB writes:        8526371
+  ✗ Latency MISMATCH: got '2
+this', expected '2'
+
+=== 2048 sets (write latency = +3 cycles) ===
+  Completed: 35/35 traces
+  [SRAM-VAR] lines from server_001:
+[SRAM-VAR] Configured sets: 2048
+[SRAM-VAR] Write latency:   3 cycles
+[SRAM-VAR] ====== Variable Latency SRAM Report ======
+[SRAM-VAR] BTB main partition sets: 2048
+[SRAM-VAR] Write latency this run:  3 cycles
+[SRAM-VAR] Total BTB writes:        8526371
+  ✗ Latency MISMATCH: got '3
+this', expected '3'
+
+=== 4096 sets (write latency = +4 cycles) ===
+  Completed: 35/35 traces
+  [SRAM-VAR] lines from server_001:
+[SRAM-VAR] Configured sets: 4096
+[SRAM-VAR] Write latency:   4 cycles
+[SRAM-VAR] ====== Variable Latency SRAM Report ======
+[SRAM-VAR] BTB main partition sets: 4096
+[SRAM-VAR] Write latency this run:  4 cycles
+[SRAM-VAR] Total BTB writes:        8526371
+  ✗ Latency MISMATCH: got '4
+this', expected '4'
+
+=== All SRAM Variable Latency simulations complete ===
+
+=== Summary verification ===
+IPC should DECREASE as sets increase (more penalty)
+MPKI should DECREASE as sets increase (more capacity)
+  sets=512: IPC=0.85754 MPKI=4.83152 latency=+1
+this (expected +1) penalty=CORRECT
+  sets=1024: IPC=0.760031 MPKI=3.65774 latency=+2
+this (expected +2) penalty=CORRECT
+  sets=2048: IPC=0.676138 MPKI=3.23634 latency=+3
+this (expected +3) penalty=CORRECT
+  sets=4096: IPC=0.606538 MPKI=3.22356 latency=+4
+this (expected +4) penalty=CORRECT

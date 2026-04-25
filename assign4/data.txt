@@ -1,0 +1,2 @@
+Hello from Thread T2!
+This content was written by T2 into data.txt

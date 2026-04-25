@@ -1,0 +1,73 @@
+Found 35 server traces
+Running MRAM MLC CSM Variable Latency simulations...
+Total: 4 set sizes × 35 traces = 140 simulations
+
+=== 512 sets | soft=+3 hard=+7 | 16 ways ===
+  Completed: 35/35 traces
+  [MLC-VAR] lines from server_001:
+[MLC-VAR] Configured sets:  512
+[MLC-VAR] Soft latency:     +3 cycles (ways 0-7)
+[MLC-VAR] Hard latency:     +7 cycles (ways 8-15)
+[MLC-VAR] Total ways:       16 (8 soft + 8 hard)
+
+  Verification for sets=512:
+  ✓ Soft latency: 3 (expected 3)
+  ✓ Hard latency: 7 (expected 7)
+  Soft verification: 
+  Hard verification: 
+  Overall:           
+
+=== 1024 sets | soft=+4 hard=+9 | 16 ways ===
+  Completed: 35/35 traces
+  [MLC-VAR] lines from server_001:
+[MLC-VAR] Configured sets:  1024
+[MLC-VAR] Soft latency:     +4 cycles (ways 0-7)
+[MLC-VAR] Hard latency:     +9 cycles (ways 8-15)
+[MLC-VAR] Total ways:       16 (8 soft + 8 hard)
+
+  Verification for sets=1024:
+  ✓ Soft latency: 4 (expected 4)
+  ✓ Hard latency: 9 (expected 9)
+  Soft verification: 
+  Hard verification: 
+  Overall:           
+
+=== 2048 sets | soft=+5 hard=+11 | 16 ways ===
+  Completed: 35/35 traces
+  [MLC-VAR] lines from server_001:
+[MLC-VAR] Configured sets:  2048
+[MLC-VAR] Soft latency:     +5 cycles (ways 0-7)
+[MLC-VAR] Hard latency:     +11 cycles (ways 8-15)
+[MLC-VAR] Total ways:       16 (8 soft + 8 hard)
+
+  Verification for sets=2048:
+  ✓ Soft latency: 5 (expected 5)
+  ✓ Hard latency: 11 (expected 11)
+  Soft verification: 
+  Hard verification: 
+  Overall:           
+
+=== 4096 sets | soft=+6 hard=+13 | 16 ways ===
+  Completed: 35/35 traces
+  [MLC-VAR] lines from server_001:
+[MLC-VAR] Configured sets:  4096
+[MLC-VAR] Soft latency:     +6 cycles (ways 0-7)
+[MLC-VAR] Hard latency:     +13 cycles (ways 8-15)
+[MLC-VAR] Total ways:       16 (8 soft + 8 hard)
+
+  Verification for sets=4096:
+  ✓ Soft latency: 6 (expected 6)
+  ✓ Hard latency: 13 (expected 13)
+  Soft verification: 
+  Hard verification: 
+  Overall:           
+
+=== All MLC simulations complete ===
+
+=== Summary (server_001) ===
+Note: MLC IPC should be LOWER than SLC due to higher write penalties
+Note: MLC MPKI should be LOWER than SLC due to 2× more ways (16 vs 8)
+  sets=512: IPC=0.648918 MPKI=3.50706 soft=+3 hard=+7 verify=
+  sets=1024: IPC=0.644942 MPKI=3.22436 soft=+4 hard=+9 verify=
+  sets=2048: IPC=0.711477 MPKI=3.22356 soft=+5 hard=+11 verify=
+  sets=4096: IPC=0.684632 MPKI=3.22356 soft=+6 hard=+13 verify=

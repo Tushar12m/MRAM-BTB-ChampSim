@@ -1,0 +1,70 @@
+Building MRAM MLC CSM binaries (16 ways, soft+hard)...
+
+=== Building MLC 512 sets ===
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(512, 16);
+  btb_partition[1].init_btb(64, 1);
+make: *** [Makefile:52: obj/btb/btb.o] Error 1
+
+[1mChampSim build FAILED!
+
+✗ FAILED for 512
+btb/btb.cc:128:29: error: ‘mlc_soft_penalty_cycles’ was not declared in this scope
+btb/btb.cc:129:29: error: ‘mlc_soft_writes’ was not declared in this scope
+btb/btb.cc:131:29: error: ‘mlc_hard_penalty_cycles’ was not declared in this scope
+btb/btb.cc:132:29: error: ‘mlc_hard_writes’ was not declared in this scope
+btb/btb.cc:138:29: error: ‘mlc_soft_penalty_cycles’ was not declared in this scope
+
+=== Building MLC 1024 sets ===
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(1024, 16);
+  btb_partition[1].init_btb(64, 1);
+make: *** [Makefile:52: obj/btb/btb.o] Error 1
+
+[1mChampSim build FAILED!
+
+✗ FAILED for 1024
+btb/btb.cc:128:29: error: ‘mlc_soft_penalty_cycles’ was not declared in this scope
+btb/btb.cc:129:29: error: ‘mlc_soft_writes’ was not declared in this scope
+btb/btb.cc:131:29: error: ‘mlc_hard_penalty_cycles’ was not declared in this scope
+btb/btb.cc:132:29: error: ‘mlc_hard_writes’ was not declared in this scope
+btb/btb.cc:138:29: error: ‘mlc_soft_penalty_cycles’ was not declared in this scope
+
+=== Building MLC 2048 sets ===
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(2048, 16);
+  btb_partition[1].init_btb(64, 1);
+make: *** [Makefile:52: obj/btb/btb.o] Error 1
+
+[1mChampSim build FAILED!
+
+✗ FAILED for 2048
+btb/btb.cc:128:29: error: ‘mlc_soft_penalty_cycles’ was not declared in this scope
+btb/btb.cc:129:29: error: ‘mlc_soft_writes’ was not declared in this scope
+btb/btb.cc:131:29: error: ‘mlc_hard_penalty_cycles’ was not declared in this scope
+btb/btb.cc:132:29: error: ‘mlc_hard_writes’ was not declared in this scope
+btb/btb.cc:138:29: error: ‘mlc_soft_penalty_cycles’ was not declared in this scope
+
+=== Building MLC 4096 sets ===
+Partition config:
+    void init_btb (int32_t Sets, int32_t Assoc) {
+  btb_partition[0].init_btb(4096, 16);
+  btb_partition[1].init_btb(64, 1);
+make: *** [Makefile:52: obj/btb/btb.o] Error 1
+
+[1mChampSim build FAILED!
+
+✗ FAILED for 4096
+btb/btb.cc:128:29: error: ‘mlc_soft_penalty_cycles’ was not declared in this scope
+btb/btb.cc:129:29: error: ‘mlc_soft_writes’ was not declared in this scope
+btb/btb.cc:131:29: error: ‘mlc_hard_penalty_cycles’ was not declared in this scope
+btb/btb.cc:132:29: error: ‘mlc_hard_writes’ was not declared in this scope
+btb/btb.cc:138:29: error: ‘mlc_soft_penalty_cycles’ was not declared in this scope
+
+✓ Restored convBTB.btb
+
+=== MLC Binaries ===
+ls: cannot access 'bin/champsim_mlc_*': No such file or directory

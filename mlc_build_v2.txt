@@ -1,0 +1,52 @@
+=== Pre-flight checks ===
+BTB file MLC lines: 22 (need >= 6)
+main.cc MLC lines: 3 (need >= 2)
+✓ Pre-flight passed
+
+==============================
+Building: 512 sets (soft=+3 hard=+7 16 ways)
+==============================
+Config:   btb_partition[0].init_btb(512, 16);
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: champsim_mlc_varlat_512sets
+
+==============================
+Building: 1024 sets (soft=+4 hard=+9 16 ways)
+==============================
+Config:   btb_partition[0].init_btb(1024, 16);
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: champsim_mlc_varlat_1024sets
+
+==============================
+Building: 2048 sets (soft=+5 hard=+11 16 ways)
+==============================
+Config:   btb_partition[0].init_btb(2048, 16);
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: champsim_mlc_varlat_2048sets
+
+==============================
+Building: 4096 sets (soft=+6 hard=+13 16 ways)
+==============================
+Config:   btb_partition[0].init_btb(4096, 16);
+LLC Replacement: lru
+Cores: 1
+Binary: bin/hashed_perceptron-convBTB-no-next_line-spp_dev-no-lru-1core
+
+✓ Built: champsim_mlc_varlat_4096sets
+
+✓ Restored clean convBTB.btb
+
+=== All MLC Binaries ===
+-rwxr-xr-x 1 tusha tusha 2163200 Apr 17 10:34 bin/champsim_mlc_varlat_1024sets
+-rwxr-xr-x 1 tusha tusha 2163200 Apr 17 10:35 bin/champsim_mlc_varlat_2048sets
+-rwxr-xr-x 1 tusha tusha 2163200 Apr 17 10:36 bin/champsim_mlc_varlat_4096sets
+-rwxr-xr-x 1 tusha tusha 2163200 Apr 17 10:34 bin/champsim_mlc_varlat_512sets

@@ -1,0 +1,149 @@
+Initialize SIGNATURE TABLE
+ST_SET: 1
+ST_WAY: 256
+ST_TAG_BIT: 16
+ST_TAG_MASK: ffff
+
+Initialize PATTERN TABLE
+PT_SET: 512
+PT_WAY: 4
+SIG_DELTA_BIT: 7
+C_SIG_BIT: 4
+C_DELTA_BIT: 4
+
+Initialize PREFETCH FILTER
+FILTER_SET: 1024
+
+*** ChampSim Multicore Out-of-Order Simulator ***
+
+Warmup Instructions: 50000000
+Simulation Instructions: 50000000
+Number of CPUs: 1
+LLC sets: 2048
+LLC ways: 16
+Off-chip DRAM Size: 4096 MB Channels: 1 Width: 64-bit Data Rate: 3200 MT/s
+
+CPU 0 runs /home/tusha/ChampSim-master-BTBX/dpc3_traces/ipc1_public/server_037.champsimtrace.xz
+Basic BTB sets: 4096 ways: 4 indirect buffer size: 4096 RAS size: 64
+CPU 0 L1D next line prefetcher
+Heartbeat CPU 0 instructions: 10000001 cycles: 3324622 heartbeat IPC: 3.00786 cumulative IPC: 3.00786 (Simulation time: 0 hr 0 min 35 sec) 
+Heartbeat CPU 0 instructions: 20000002 cycles: 6646923 heartbeat IPC: 3.00996 cumulative IPC: 3.00891 (Simulation time: 0 hr 1 min 16 sec) 
+Heartbeat CPU 0 instructions: 30000003 cycles: 10017041 heartbeat IPC: 2.96726 cumulative IPC: 2.9949 (Simulation time: 0 hr 1 min 49 sec) 
+Heartbeat CPU 0 instructions: 40000000 cycles: 13341366 heartbeat IPC: 3.00813 cumulative IPC: 2.99819 (Simulation time: 0 hr 2 min 22 sec) 
+Heartbeat CPU 0 instructions: 50000003 cycles: 16664917 heartbeat IPC: 3.00883 cumulative IPC: 3.00032 (Simulation time: 0 hr 2 min 56 sec) 
+
+Warmup complete CPU 0 instructions: 50000003 cycles: 16664917 (Simulation time: 0 hr 2 min 56 sec) 
+
+Heartbeat CPU 0 instructions: 60000001 cycles: 29327141 heartbeat IPC: 0.789751 cumulative IPC: 0.789751 (Simulation time: 0 hr 3 min 22 sec) 
+Heartbeat CPU 0 instructions: 70000001 cycles: 42131609 heartbeat IPC: 0.780977 cumulative IPC: 0.785339 (Simulation time: 0 hr 3 min 53 sec) 
+Heartbeat CPU 0 instructions: 80000002 cycles: 54805219 heartbeat IPC: 0.789041 cumulative IPC: 0.78657 (Simulation time: 0 hr 4 min 22 sec) 
+Heartbeat CPU 0 instructions: 90000002 cycles: 67508936 heartbeat IPC: 0.787171 cumulative IPC: 0.78672 (Simulation time: 0 hr 4 min 57 sec) 
+*** Reached end of trace for Core: 0 Repeating trace: /home/tusha/ChampSim-master-BTBX/dpc3_traces/ipc1_public/server_037.champsimtrace.xz
+Heartbeat CPU 0 instructions: 100000000 cycles: 80242811 heartbeat IPC: 0.785307 cumulative IPC: 0.786437 (Simulation time: 0 hr 5 min 25 sec) 
+Finished CPU 0 instructions: 50000001 cycles: 63577895 cumulative IPC: 0.786437 (Simulation time: 0 hr 5 min 25 sec) 
+
+ChampSim completed all CPUs
+
+Region of Interest Statistics
+
+CPU 0
+XXX cumulative-IPC 0.786437
+XXX instructions 50000001
+XXX cycles 63577895
+L1D TOTAL     ACCESS:   21860735  HIT:   20877434  MISS:     983301
+L1D LOAD      ACCESS:    7856918  HIT:    7371587  MISS:     485331
+L1D RFO       ACCESS:    6301836  HIT:    6232925  MISS:      68911
+L1D PREFETCH  ACCESS:    7701981  HIT:    7272922  MISS:     429059
+L1D WRITEBACK ACCESS:          0  HIT:          0  MISS:          0
+L1D PREFETCH  REQUESTED:    7897238  ISSUED:    7808916
+XXX L1D-USEFUL 120532
+XXX L1D-USELESS 308532
+L1D AVERAGE MISS LATENCY: 28.9222 cycles
+L1I TOTAL     ACCESS:    9344911  HIT:    5311003  MISS:    4033908
+L1I LOAD      ACCESS:    9344911  HIT:    5311003  MISS:    4033908
+L1I RFO       ACCESS:          0  HIT:          0  MISS:          0
+L1I PREFETCH  ACCESS:          0  HIT:          0  MISS:          0
+L1I WRITEBACK ACCESS:          0  HIT:          0  MISS:          0
+L1I PREFETCH  REQUESTED:          0  ISSUED:          0
+XXX L1I-USEFUL 0
+XXX L1I-USELESS 0
+L1I AVERAGE MISS LATENCY: 14.2746 cycles
+L2C TOTAL     ACCESS:    9373010  HIT:    9054072  MISS:     318938
+L2C LOAD      ACCESS:    4516436  HIT:    4365808  MISS:     150628
+L2C RFO       ACCESS:      68740  HIT:      41432  MISS:      27308
+L2C PREFETCH  ACCESS:    4497501  HIT:    4357146  MISS:     140355
+L2C WRITEBACK ACCESS:     290333  HIT:     289686  MISS:        647
+L2C PREFETCH  REQUESTED:    6036255  ISSUED:    6033127
+XXX L2C-USEFUL 6783
+XXX L2C-USELESS 133483
+L2C AVERAGE MISS LATENCY: 45.43 cycles
+LLC TOTAL     ACCESS:    1744409  HIT:    1691014  MISS:      53395
+LLC LOAD      ACCESS:     150560  HIT:     136878  MISS:      13682
+LLC RFO       ACCESS:      27306  HIT:      22621  MISS:       4685
+LLC PREFETCH  ACCESS:    1426350  HIT:    1391816  MISS:      34534
+LLC WRITEBACK ACCESS:     140193  HIT:     139699  MISS:        494
+LLC PREFETCH  REQUESTED:          0  ISSUED:          0
+XXX LLC-USEFUL 3584
+XXX LLC-USELESS 30971
+LLC AVERAGE MISS LATENCY: 163.513 cycles
+Major fault: 0 Minor fault: 5652
+CPU 0 L1D next line prefetcher final stats
+
+DRAM Statistics
+ CHANNEL 0
+ RQ ROW_BUFFER_HIT:       8425  ROW_BUFFER_MISS:      44475
+ DBUS_CONGESTED:      23811
+ WQ ROW_BUFFER_HIT:       1139  ROW_BUFFER_MISS:      10501  FULL:          0
+
+ AVG_CONGESTED_CYCLE: 5
+
+CPU 0 Branch Prediction Accuracy: 93.9332% MPKI: 10.918 Average ROB Occupancy at Mispredict: 33.4537
+
+XXX total_mispredicts 545900
+XXX total_target_mispredicts1 429726
+XXX total_target_mispredicts2 109962
+XXX total_direction_mispredicts 6212
+XXX mispredict_on_btb_hit 270952
+XXX NOT_BRANCH: 0
+XXX BRANCH_DIRECT_JUMP: 0
+XXX BRANCH_INDIRECT: 0
+XXX BRANCH_CONDITIONAL: 0
+XXX BRANCH_DIRECT_CALL: 1
+XXX BRANCH_INDIRECT_CALL: 44693
+XXX BRANCH_RETURN: 226258
+XXX BRANCH_OTHER: 0
+Branch types
+NOT_BRANCH: 41001439 82.0029%
+BRANCH_DIRECT_JUMP: 541938 1.08388%
+BRANCH_INDIRECT: 59716 0.119432%
+BRANCH_CONDITIONAL: 5916825 11.8336%
+BRANCH_DIRECT_CALL: 1005455 2.01091%
+BRANCH_INDIRECT_CALL: 234433 0.468866%
+BRANCH_RETURN: 1239857 2.47971%
+BRANCH_OTHER: 0 0%
+
+XXX BTB_reads: 6560064
+XXX BTB_writes: 3875988
+XXX PageBTB_reads: 0
+XXX PageBTB_writes: 0
+XXX PageBTB_readsBeforeWrite: 0
+XXX RegionBTB_reads: 0
+XXX RegionBTB_writes: 0
+XXX RegionBTB_readsBeforeWrite: 0
+XXX BTB_4D_Hits 538927
+XXX BTB_6D_Hits 768607
+XXX BTB_8D_Hits 886935
+XXX BTB_12D_Hits 515918
+XXX BTB_18D_Hits 674451
+XXX BTB_25D_Hits 190039
+XXX BTB_46D_Hits 59325
+XXX BTB_Ret_Hits 1188437
+XXX BTB_4D_Misses 14863
+XXX BTB_6D_Misses 12744
+XXX BTB_8D_Misses 37724
+XXX BTB_12D_Misses 68493
+XXX BTB_18D_Misses 21698
+XXX BTB_25D_Misses 52072
+XXX BTB_46D_Misses 9722
+XXX BTB_Ret_Misses 51420
+XXX Num_unique_branches 5254
